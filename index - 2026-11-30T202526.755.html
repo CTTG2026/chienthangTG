@@ -1,0 +1,1518 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trung tâm Đào tạo &amp; Sát hạch Lái xe Chiến Thắng TG</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#332613;background:#fff9e9;--dark:#3c2a11;--muted:#66573f;--line:#e7d7af;--accent:#f7cc4e;--accent-border:#be891a;--warm:#fff1c9;--soft:#fffbf0;--green:#1c513d}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+.shell{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:100vh}
+aside{background:linear-gradient(155deg,#ffe68f 0%,#f7cf5e 46%,#f2c654 100%);color:var(--dark);border-inline-end:1px solid #dcb34b;padding:20px 18px;display:flex;flex-direction:column;gap:22px}
+.brand{display:grid;justify-items:center;gap:5px;text-align:center;margin-inline:-7px;padding-bottom:14px;border-bottom:1px solid #76511135}
+.brand img{display:block;width:82px;height:auto}
+.brand span,.brand strong{display:block}
+.brand span{font-size:.625rem;line-height:1.45;font-weight:750;letter-spacing:.015em;color:#624914}
+.brand strong{margin-top:2px;font-size:1.5rem;line-height:1.15;font-weight:850;color:#40270e}
+nav{display:grid;gap:8px}nav button{border:0;text-align:left;color:var(--dark);background:transparent;border-radius:8px;padding:11px 13px}
+nav button:hover{background:#fff3ca}nav button[aria-current="page"]{background:#66420c;color:#fff7d7;font-weight:750}
+.account{margin-top:auto;padding-top:12px;border-top:1px solid #76511135;color:#4f3509;overflow-wrap:anywhere;font-size:14px}
+.account a{color:#4d2a08;text-underline-offset:2px}
+main{width:min(100%,1440px);padding:34px clamp(18px,4vw,64px)}
+h1,h2,h3,p{margin-top:0}h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.045em;line-height:1.15;margin-bottom:10px}h2{font-size:23px;margin-bottom:8px}h3{font-size:17px;margin-bottom:12px}
+.muted{color:var(--muted)}.banner{background:#f7ecc4;color:#594406;border:1px solid #eadba5;padding:10px 15px;border-radius:8px;font-size:14px;margin-bottom:24px}
+.heading,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.heading{margin:25px 0 18px}.heading p{margin-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:21px}
+.card,.panel{background:#fff;border:1px solid var(--line);border-radius:13px}.card{padding:15px 18px}.card strong{display:block;font-size:29px;color:var(--dark);line-height:1.2}.card span{color:var(--muted);font-size:14px}
+.panel{overflow:hidden;margin-bottom:16px}.tools{padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.tools input{width:min(100%,320px)}.tools select{max-width:100%}
+.btn{min-height:41px;padding:8px 13px;background:white;border:1px solid #cfb879;border-radius:8px;color:var(--dark);font-weight:650;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn:hover{background:var(--warm)}.primary{background:var(--accent);border-color:var(--accent-border)}.primary:hover{background:#ffdb6a}.quiet{min-height:32px;font-size:14px;padding:5px 9px}.actions{display:flex;gap:7px;flex-wrap:wrap}
+.scroll{overflow:auto}table{width:100%;min-width:550px;border-collapse:collapse;text-align:left}th,td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:middle}th{font-size:14px;background:var(--warm);color:var(--dark)}td{font-size:15px}td small{display:block;color:var(--muted)}.empty{padding:27px;color:var(--muted)}
+.pill{display:inline-block;background:#e6f2e9;color:#20533d;border-radius:20px;padding:3px 9px;white-space:nowrap;font-size:13px}.closed{background:#eef0ee;color:#455049}
+input,select,textarea{padding:8px 10px;border:1px solid #cfb879;border-radius:7px;background:#fff;color:inherit;min-height:40px}textarea{resize:vertical}
+:focus-visible{outline:3px solid #886400;outline-offset:2px}
+dialog{width:min(660px,calc(100vw - 26px));max-height:90vh;border:1px solid var(--line);border-radius:14px;padding:22px;color:inherit;box-shadow:0 15px 60px #50330740}
+dialog::backdrop{background:#2b1c0ba0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.form-grid label{display:grid;gap:4px;font-size:14px;font-weight:600}.full{grid-column:1/-1}
+.form-grid input:not([type=checkbox]),.form-grid select,.form-grid textarea{width:100%}fieldset{border:1px solid var(--line);border-radius:8px;margin:0}fieldset label{display:flex!important;align-items:center;gap:7px!important}input[type=checkbox]{min-height:auto;width:17px;height:17px;accent-color:var(--green)}.error{color:#9f2a22;margin:6px 0;white-space:pre-line}
+.course-dialog{width:min(820px,calc(100vw - 26px));padding:0;overflow:hidden}
+.course-dialog #editor{display:flex;flex-direction:column;max-height:86vh}
+.course-dialog .editor-header,.course-dialog .editor-footer{padding:14px 21px;background:#fff;flex-shrink:0}
+.course-dialog .editor-header{border-bottom:1px solid var(--line)}.editor-header h2{margin:0}
+.course-dialog .editor-footer{border-top:1px solid var(--line)}.editor-footer .actions{justify-content:flex-end}
+.course-dialog #fields{display:block;margin:0;padding:16px 21px;overflow:auto;min-height:0}
+.course-dialog #error{margin-top:0}.course-dialog #error:empty{display:none}
+.course-group{border:1px solid;border-radius:10px;padding:13px 15px;margin:0 0 13px}
+.course-group:last-child{margin-bottom:0}
+.course-info{background:#fff2cd;border-color:#e1be68;color:#594008}
+.course-schedule{background:var(--soft);border-color:#e6d39b;color:#594208}
+.course-group h3{margin:0 0 12px;font-size:16px}.course-group .form-grid{margin:0;gap:11px 14px}
+.course-group label{align-content:start;min-width:0}.course-group input[readonly]{background:#f8f1e0;color:var(--muted)}
+.field-title{display:block}.required-mark{color:#ab2a23}.hint{font-size:13px;font-weight:400;line-height:1.35;color:var(--muted)}
+.course-schedule .hint{color:#63552f}
+.schedule-preview{margin:0 14px 14px}.schedule-preview dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 14px;margin:0}
+.schedule-preview dt{font-size:13px}.schedule-preview dd{margin:1px 0;font-weight:650}
+.student-dialog{width:min(880px,calc(100vw - 26px))}
+.student-dialog .editor-header{align-items:flex-start}
+.editor-subtitle{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.student-course{margin:0 0 15px;background:var(--warm);border:1px solid #e4c376;border-radius:9px;padding:12px 14px}.student-course label{grid-column:1/-1}.student-course p{margin:0}.student-core{margin:0 0 16px}.student-core label,.student-group label{align-content:start;min-width:0}
+.scan-zone{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--soft);border:1px dashed #c9aa67;border-radius:9px;padding:10px 14px}
+.scan-zone small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.student-group{border:1px solid var(--line);border-radius:9px;margin:0 0 13px;overflow:hidden}
+.student-group summary{background:var(--warm);color:var(--dark);cursor:pointer;padding:10px 13px;font-weight:700}
+.student-group-body{padding:11px 13px}
+.student-group .form-grid{margin:0}
+.student-group .checks{padding:6px 10px 9px}
+.checks legend{font-size:14px;font-weight:650}.checks>div{display:flex;flex-wrap:wrap;gap:7px 13px}
+.license-card{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:9px}
+.license-card .row{margin-bottom:8px}.license-card .form-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.minor-notice{background:#fff6dc;border-radius:8px;padding:10px}
+@media(max-width:590px){.license-card .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:475px){.license-card .form-grid{grid-template-columns:1fr}.student-dialog .editor-footer .btn{padding:7px 8px}}
+.admission-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;padding:14px}
+.admission-filters label{display:grid;flex:1 1 150px;gap:4px;min-width:0;font-size:14px;font-weight:600}
+.admission-filters input,.admission-filters select{width:100%;min-width:0}
+.filter-range{display:flex;flex:2 1 290px;gap:8px}.filter-actions{margin-left:auto}
+#filterStatus{flex:1 1 100%;margin:0;min-height:1.35em}
+.admissions-panel table{min-width:1080px}.admissions-panel th,.admissions-panel td{padding:10px 11px}
+.grade-tag{display:inline-block;padding:2px 9px;border-radius:12px;font-weight:750;white-space:nowrap;background:#e6eaee;color:#3b4751}
+.tag-a{background:#d8f0ef;color:#09574f}.tag-a1{background:#ede2ff;color:#57338b}.tag-b01{background:#dcecff;color:#1e4f93}
+.tag-b{background:#ffedcf;color:#754300}.tag-c1{background:#fbe0e6;color:#862640}
+.recruitment-board{display:grid;grid-template-columns:clamp(10.5rem,18%,16rem) minmax(0,1fr);gap:14px;align-items:start}
+.recruitment-months{display:grid;gap:8px;min-width:0;max-height:clamp(15rem,calc(100dvh - 13rem),42rem);overflow-y:auto;padding:4px;overscroll-behavior-y:contain}
+.recruitment-month{display:block;text-align:left;width:100%;padding:5px 6px;background:#fff;color:inherit;border:1px solid var(--line);border-radius:13px}
+.recruitment-month[aria-pressed=true]{background:#fffaeb;border-color:#c69930;box-shadow:inset 0 0 0 1px #c69930}
+.recruitment-month:hover{border-color:#a18f53}
+.recruitment-month-title{display:block;padding:0 2px 4px;font-size:15px;text-align:center}
+.recruitment-grade-row{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:3px;min-height:24px;padding:2px 0;border-top:1px solid var(--line)}
+.recruitment-grade-row>.grade-tag{justify-self:start;font-size:12px;padding:1px 5px}
+.recruitment-chips{display:flex;align-items:center;gap:3px;min-width:0}
+.recruitment-chip{display:block;min-width:0;max-width:100%;padding:2px 4px;border:1px solid var(--line);background:#fff;border-radius:7px}
+.recruitment-chip.few{background:#fff5d8;border-color:#e4cb89}.recruitment-chip.full{background:#fff1f0;border-color:#e9c2bf}
+.recruitment-chip-line{display:block;font-size:12px;line-height:1.15;white-space:nowrap}
+.recruitment-chip-line strong{display:block;overflow:hidden;text-overflow:ellipsis}
+.recruitment-chip-line small{display:block;overflow:hidden;text-overflow:ellipsis;color:var(--muted);font-variant-numeric:tabular-nums}
+.recruitment-chip .recruitment-bar{height:3px;margin-top:2px}
+.recruitment-chip-more{flex:none;color:var(--muted);font-size:12px;white-space:nowrap}
+.recruitment-bar{display:block;height:6px;background:#dde2e0;border-radius:20px;overflow:hidden;margin-top:5px}
+.recruitment-bar>span{display:block;height:100%;background:#28784f}
+.recruitment-bar.few>span{background:#b47705}.recruitment-bar.full>span{background:#b84140}
+.recruitment-detail>header{padding:13px 14px 10px;border-bottom:1px solid var(--line)}
+.recruitment-detail h2{margin-bottom:8px}
+.recruitment-legend{display:flex;flex-wrap:wrap;column-gap:13px;row-gap:5px;list-style:none;margin:0;padding:0;color:var(--muted);font-size:13px}
+.recruitment-legend li{display:flex;gap:5px;align-items:center}.recruitment-legend li span{width:9px;height:9px;border-radius:50%;background:#28784f}
+.recruitment-legend li .empty-seat{background:#d0d6d3}.recruitment-legend li .few{background:#b47705}.recruitment-legend li .full{background:#b84140}
+.recruitment-detail{container-type:inline-size}
+.recruitment-columns{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+@container (width < 44rem){.recruitment-columns{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container (width < 28rem){.recruitment-columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (width < 18rem){.recruitment-columns{grid-template-columns:minmax(0,1fr)}}
+.recruitment-column{padding:9px 3px;border-left:1px dashed var(--line)}
+.recruitment-column:first-child{border-left:0}
+.recruitment-column>h3{text-align:center;margin:0 0 9px;font-size:15px}
+.recruitment-column-empty{padding:7px 2px;font-size:13px;color:var(--muted);text-align:center}
+.recruitment-course{padding:8px 5px;background:var(--soft);border:1px solid var(--line);border-radius:14px;margin-bottom:8px}
+.recruitment-course.few{background:#fff8e5;border-color:#e9d19b}.recruitment-course.full{background:#fff1f0;border-color:#e9c2bf}
+.recruitment-course.unknown{background:#f5f6f5;border-color:var(--line)}
+.recruitment-course h3{font-size:15px;margin:0 0 6px;overflow-wrap:anywhere}
+.recruitment-course dl{font-size:13px;margin:0 0 7px}
+.recruitment-course dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 3px;line-height:1.3}
+.recruitment-course dl div+div{margin-top:3px}
+.recruitment-course dt{color:var(--muted)}
+.recruitment-course dd{margin:0;font-weight:650;white-space:nowrap}
+.recruitment-count{display:flex;flex-wrap:wrap;gap:2px 5px;justify-content:space-between;font-size:13px}
+.recruitment-capacity{font-size:13px;color:#205138;margin:5px 0 0}
+.recruitment-capacity.few{color:#75500b}.recruitment-capacity.full{color:#922d2b}.recruitment-capacity.unknown{color:var(--muted)}
+@media(max-width:850px){.recruitment-board{grid-template-columns:1fr}.recruitment-months{max-height:18rem}}
+.courses-panel table{min-width:830px}.roster-panel table{min-width:1010px}
+.table-link{border:0;padding:1px 0;background:none;color:#74500c;text-align:left;font-weight:700}
+.table-link:hover{text-decoration:underline}
+.course-row{cursor:pointer}.course-row:hover,.course-row:focus-within{background:var(--soft)}
+.course-row .table-link small{margin-top:2px;color:var(--muted);font-weight:500}
+.roster-heading{color:#382d0d;background:#fff5d8;border:1px solid #ead488;border-left:5px solid #d0a332;border-radius:12px;padding:16px 18px;align-items:flex-start}
+.roster-heading-content{flex:1 1 250px;min-width:0}
+.roster-heading-label{font-size:14px;font-weight:650;color:#62501c;margin:0 0 4px}
+.roster-heading h1{margin:0;color:#2e260f;overflow-wrap:anywhere}
+.roster-course-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:10px 0 0;color:#62501c;font-size:14px}
+.dossier-list-status{min-width:185px;max-width:320px}
+.dossier-list-status strong{color:#7b321c}.dossier-list-status.complete strong{color:#205138}
+.dossier-list-status small{white-space:normal;margin-top:3px}
+.roster-meta{padding:8px 14px 12px;margin:0;color:var(--muted)}
+.roster-tools label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.roster-tools{align-items:flex-end}.roster-tools button{margin-left:auto}
+.roster-panel td:first-child,.roster-panel th:first-child{width:60px}
+.enrollment{min-width:105px}.enrollment progress{display:block;width:100%;height:8px;margin-top:5px;appearance:none;border:0;border-radius:8px;background:#e5ebe5}
+.enrollment progress::-webkit-progress-bar{background:#e5ebe5;border-radius:8px}
+.enrollment progress::-webkit-progress-value{background:var(--fill,#35875d);border-radius:8px}
+.enrollment progress::-moz-progress-bar{background:var(--fill,#35875d);border-radius:8px}
+.enrollment .near-capacity{--fill:#b87a09}.enrollment .full-capacity{--fill:#b74340}
+.dossier-back{margin:24px 0 12px}
+.dossier-card{display:flex;align-items:flex-start;flex-wrap:wrap;gap:18px;padding:18px}
+.dossier-portrait{display:grid;place-items:center;width:88px;min-height:108px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--muted);font-size:13px;text-align:center;overflow:hidden}
+.dossier-portrait img{width:100%;height:108px;object-fit:cover}
+.dossier-info{flex:1 1 290px;min-width:0}.dossier-identity{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:10px}
+.dossier-identity h1{font-size:clamp(23px,3.2vw,36px);margin:0;overflow-wrap:anywhere}
+.dossier-info dl{display:flex;flex-wrap:wrap;gap:7px 18px;margin:0}
+.dossier-info dl div{display:flex;flex-wrap:wrap;gap:5px}
+.dossier-info dt{color:var(--muted);font-size:14px}.dossier-info dd{font-size:14px;margin:0;overflow-wrap:anywhere}
+.dossier-checklist{padding:18px}.dossier-summary{padding:10px 13px;border-radius:8px;background:#fff1e9;color:#7b321c;margin-bottom:12px}
+.dossier-summary p{margin:2px 0 0;font-size:14px}.dossier-summary.dossier-complete{color:#205138;background:#e9f4e9}
+.dossier-checklist ol{margin:0;padding:0;list-style:none}
+.dossier-item{padding:11px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:11px;min-height:57px}
+.dossier-item input[type=checkbox]{appearance:auto;accent-color:#24784a;margin:0;width:19px;height:19px;flex-shrink:0}
+.dossier-item input[type=checkbox]:disabled:checked{appearance:none;background:#24784a;border-radius:4px;border:0;opacity:1;display:grid;place-content:center}
+.dossier-item input[type=checkbox]:disabled:checked::after{content:'✓';color:white;font-size:14px;font-weight:800}
+.dossier-label{flex:1;min-width:0}.dossier-label small{display:block;color:var(--muted)}
+.dossier-checked .dossier-label small{color:#24784a}
+.dossier-item-actions{display:flex;gap:9px;align-items:center}.dossier-thumb{display:block;width:42px;height:48px;object-fit:cover;border:1px solid var(--line);border-radius:5px}
+#toast{position:fixed;right:18px;bottom:18px;max-width:calc(100vw - 36px);background:var(--dark);color:white;padding:10px 15px;border-radius:8px}
+@media(max-width:760px){.shell{display:block}aside{gap:12px;padding:12px 16px;border-inline-end:0;border-bottom:1px solid #dcb34b}.brand{grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center;gap:9px;margin:0;padding-bottom:9px;text-align:left}.brand img{width:49px}.brand strong{font-size:1.25rem}nav{display:flex;flex-wrap:wrap;gap:4px}nav button{padding:8px 9px}main{padding-top:20px}.cards{gap:7px}.card{padding:10px}.card strong{font-size:23px}.card span{font-size:13px}}
+@media(max-width:475px){.course-dialog .editor-header,.course-dialog .editor-footer,.course-dialog #fields{padding-left:12px;padding-right:12px}.course-group{padding:11px}.form-grid{grid-template-columns:1fr}.tools input{width:100%}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.payment-dialog{width:min(680px,calc(100vw - 24px));max-width:none;max-height:90dvh;padding:0}
+.payment-dialog form{display:flex;flex-direction:column;max-height:inherit}
+.payment-dialog .editor-header,.payment-dialog .editor-footer{padding:12px 18px}
+.payment-dialog .editor-header h2{margin:0}
+#payment-fields{overflow:auto;padding:0 18px 12px}
+.payment-dialog .editor-footer:has(#payment-save[hidden]):not(:has(#payment-error:not(:empty))){display:none}
+#payment-error:empty{display:none}
+.receipt-notice{padding:8px 11px;border-radius:8px;background:#f2ead2;margin:0}
+.tuition-panel{margin-bottom:20px}
+.student-options summary{cursor:pointer;color:#674800;font-weight:650;white-space:nowrap;list-style:none}
+.student-options summary::-webkit-details-marker{display:none}
+.student-options div,.receipt-actions{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.student-options div{flex-direction:column;align-items:flex-start;min-width:120px}
+.receipt-actions a{text-decoration:none}
+.receipt-line{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.form-grid .receipt-line-toggle{display:flex;align-items:center;gap:8px;cursor:pointer}
+.receipt-line-toggle input{width:auto;margin:0}
+.receipt-line .hint{margin:4px 0}
+.receipt-line-fields{margin:8px 0 0;padding:0;border:0;min-width:0}
+.receipt-line-fields > label{display:grid!important;align-items:start}
+.receipt-total{padding:8px 6px;border-top:1px solid #e4d8b5}
+.tuition-balance{white-space:nowrap}
+.receipt-history-heading{margin-bottom:8px}
+@media(max-width:480px){#payment-fields{padding-inline:10px}.payment-dialog .form-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+<div class="brand"><img src="data:image/webp;base64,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" width="252" height="288" alt=""><div><span>TRUNG TÂM ĐÀO TẠO &amp; SÁT HẠCH LÁI XE</span><strong>CHIẾN THẮNG TG</strong></div></div>
+<nav id="nav" aria-label="Điều hướng"></nav>
+<div id="account" class="account"></div>
+</aside>
+<main>
+<div id="sync" class="banner" hidden>CSDT · Chưa cấu hình đồng bộ</div>
+<section id="screen"><p role="status">Đang tải dữ liệu…</p></section>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+<form id="editor">
+<div class="row editor-header"><div><h2 id="dialogTitle"></h2><p class="editor-subtitle" id="editorSubtitle" hidden>Chọn khóa đào tạo trước khi nhập thông tin học viên.</p></div><button type="button" class="btn quiet" aria-label="Đóng" id="close">×</button></div>
+<div id="fields" class="form-grid"></div>
+<div class="editor-footer"><p id="error" class="error" role="alert"></p>
+<div class="actions"><button type="button" class="btn" id="cancel">Hủy</button><button class="btn primary" type="submit" id="save">Lưu</button></div></div>
+</form>
+</dialog>
+<dialog id="payment-dialog" class="payment-dialog" aria-labelledby="payment-title">
+<form id="payment-form">
+<div class="row editor-header"><h2 id="payment-title"></h2><button type="button" class="btn quiet" aria-label="Đóng" id="payment-close">×</button></div>
+<div id="payment-fields"></div>
+<div class="editor-footer"><p id="payment-error" class="error" role="alert"></p>
+<div class="actions"><button class="btn primary" type="submit" id="payment-save">Lập phiếu thu</button></div></div>
+</form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+function createAdmissionWorkbook(headers, rows) {
+  const xml = value => String(value ?? '')
+    .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF]/g, '')
+    .replace(/[&<>]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[char]))
+  const start = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+  const sheetNs = 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'
+  const officeRel = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+  const packageRel = 'http://schemas.openxmlformats.org/package/2006/relationships'
+  const lastCell = String.fromCharCode(64 + headers.length) + (rows.length + 1)
+  const dateCols = new Set([5,10])
+  const dossierColumn = headers.indexOf('Tình trạng hồ sơ')
+  const sheetRows = [headers,...rows].map((row,index) => {
+    const cells = row.map((value,col) => {
+      const ref = String.fromCharCode(65+col)+(index+1)
+      if (index && typeof value==='number') return '<c r="'+ref+'"><v>'+value+'</v></c>'
+      if (index && dateCols.has(col) && value && value >= '1900-03-01') {
+        const serial = Date.parse(value+'T00:00:00Z')/86400000+25569
+        if (Number.isFinite(serial)) return '<c r="'+ref+'" s="2"><v>'+serial+'</v></c>'
+      }
+      return '<c r="'+ref+'" t="inlineStr"'+(index?(col===dossierColumn?' s="3"':''):' s="1"')+'><is><t xml:space="preserve">'+xml(value)+'</t></is></c>'
+    }).join('')
+    return '<row r="'+(index+1)+'">'+cells+'</row>'
+  }).join('')
+  const widths = [8,10,31,19,13,16,40,25,32,26,17,30,17,68]
+  const cols = widths.map((width,index)=>'<col min="'+(index+1)+'" max="'+(index+1)+'" width="'+width+'" customWidth="1"/>').join('')
+  const files = {
+    '[Content_Types].xml': '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'+
+      '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'+
+      '<Default Extension="xml" ContentType="application/xml"/>'+
+      '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'+
+      '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'+
+      '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>',
+    '_rels/.rels': '<Relationships xmlns="'+packageRel+'"><Relationship Id="rId1" Type="'+officeRel+'/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+    'xl/workbook.xml': '<workbook xmlns="'+sheetNs+'" xmlns:r="'+officeRel+'"><bookViews><workbookView/></bookViews><sheets><sheet name="Tuyển sinh" sheetId="1" r:id="rId1"/></sheets></workbook>',
+    'xl/_rels/workbook.xml.rels': '<Relationships xmlns="'+packageRel+'"><Relationship Id="rId1" Type="'+officeRel+
+      '/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="'+officeRel+'/styles" Target="styles.xml"/></Relationships>',
+    'xl/styles.xml': '<styleSheet xmlns="'+sheetNs+'"><numFmts count="1"><numFmt numFmtId="164" formatCode="dd/mm/yyyy"/></numFmts>'+
+      '<fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts>'+
+      '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>'+
+      '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>'+
+      '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'+
+      '<cellXfs count="4"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'+
+      '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>'+
+      '<xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf></cellXfs>'+
+      '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>',
+    'xl/worksheets/sheet1.xml': '<worksheet xmlns="'+sheetNs+'"><dimension ref="A1:'+lastCell+'"/>'+
+      '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>'+
+      '<cols>'+cols+'</cols><sheetData>'+sheetRows+'</sheetData><autoFilter ref="A1:'+lastCell+'"/></worksheet>'
+  }
+  return zipWorkbook(files,start)
+}
+
+// Office Open XML files are packed into a ZIP archive using the store method.
+function zipWorkbook(files, xmlDeclaration) {
+  const encoder = new TextEncoder()
+  const local = []
+  const directory = []
+  let offset = 0
+  let directorySize = 0
+  const header = size => new DataView(new ArrayBuffer(size))
+  const crcTable = Array.from({length:256},(_,index)=>{
+    let value = index
+    for(let bit=0;bit<8;bit++) value=(value>>>1)^((value&1)?0xedb88320:0)
+    return value
+  })
+  for(const [path,xml] of Object.entries(files)){
+    const name = encoder.encode(path)
+    const data = encoder.encode(xmlDeclaration+xml)
+    let crc = 0xffffffff
+    for(const byte of data) crc=(crc>>>8)^crcTable[(crc^byte)&255]
+    crc=(crc^0xffffffff)>>>0
+    const entry=header(30)
+    entry.setUint32(0,0x04034b50,true)
+    entry.setUint16(4,20,true)
+    entry.setUint16(12,33,true)
+    entry.setUint32(14,crc,true)
+    entry.setUint32(18,data.length,true)
+    entry.setUint32(22,data.length,true)
+    entry.setUint16(26,name.length,true)
+    local.push(entry.buffer,name,data)
+    const reference=header(46)
+    reference.setUint32(0,0x02014b50,true)
+    reference.setUint16(4,20,true)
+    new Uint8Array(reference.buffer,6,26).set(new Uint8Array(entry.buffer,4,26))
+    reference.setUint32(42,offset,true)
+    directory.push(reference.buffer,name)
+    offset+=entry.byteLength+name.length+data.length
+    directorySize+=reference.byteLength+name.length
+  }
+  const end=header(22)
+  end.setUint32(0,0x06054b50,true)
+  end.setUint16(8,directory.length/2,true)
+  end.setUint16(10,directory.length/2,true)
+  end.setUint32(12,directorySize,true)
+  end.setUint32(16,offset,true)
+  return new Blob([...local,...directory,end.buffer],{
+    type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+  })
+}
+
+const $ = id => document.getElementById(id)
+const state = { view:'recruitment', recruitmentMonth:'', rosterFrom:'courses', rosterCourse:'', rosterFilter:{}, dossier:null, students:[], query:'', category:'', request:0, admissionFilter:{}, admissionResults:[] }
+const categories = ['B.01','B','C1','A1','A']
+const formatDate = value => value ? value.split('-').reverse().join('/') : '—'
+const scheduleFields = [
+  ['student_start','Ngày khai giảng web','Ngày hiển thị trên lịch học, có thể khác ngày khai giảng báo cáo.'],
+  ['roster_date','Ngày chốt khóa','Mốc để theo dõi danh sách. Chi nhánh vẫn có thể nhập khi khóa còn mở.'],
+  ['basic_yard','Ngày học sân thô'],
+  ['dat_date','Ngày chạy DAT'],
+  ['driving_yard','Ngày tập sa hình'],
+  ['exam_date','Thi sát hạch dự kiến']
+]
+const trainingModes = {'in-person':'Đào tạo tập trung','guided':'Lý thuyết từ xa / tự học có hướng dẫn'}
+const calendarDay = 86400000
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))
+const normalized = value => String(value ?? '').toLocaleLowerCase('vi').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')
+const match = (...fields) => fields.some(value => normalized(value).includes(normalized(state.query.trim())))
+const button = (label, action, id='', style='quiet') => '<button type="button" class="btn '+style+'" data-action="'+action+'" data-id="'+esc(id)+'">'+label+'</button>'
+const status = (active, on, off) => '<span class="pill '+(active?'':'closed')+'">'+(active?on:off)+'</span>'
+const heading = (title, subtitle, cta='') => '<div class="heading"><div><h1>'+title+'</h1>'+
+  (subtitle?'<p class="muted">'+subtitle+'</p>':'')+'</div>'+cta+'</div>'
+const table = (cols, id) => '<div class="scroll"><table><thead><tr>'+cols.map(name=>'<th scope="col">'+name+'</th>').join('')+'</tr></thead><tbody id="'+id+'"></tbody></table></div>'
+const empty = (span, message) => '<tr><td class="empty" colspan="'+span+'">'+message+'</td></tr>'
+const option = (value,label,current) => '<option value="'+esc(value)+'" '+(String(value)===String(current)?'selected':'')+'>'+esc(label)+'</option>'
+const courseOption = (course,current) => option(course.id,course.name+' · '+course.code,current)
+async function api(path, data) {
+  const response = await fetch('/api/'+path, data ? {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)} : undefined)
+  const result = await response.json()
+  if (!response.ok) throw Object.assign(new Error(result.error || 'Không thể tải dữ liệu.'),{status:response.status})
+  return result
+}
+function notify(message) {
+  clearTimeout(notify.timer)
+  $('toast').textContent=message
+  $('toast').hidden=false
+  notify.timer=setTimeout(()=>{$('toast').hidden=true},4500)
+}
+async function refresh() {
+  state.data = await api('data')
+  const { user, courses } = state.data
+  if (!courses.some(course=>course.id===state.admissionFilter.course)) state.admissionFilter.course=''
+  $('account').innerHTML='<strong>'+esc(user.admin?'Quản trị viên':user.sales?'Nhân viên kinh doanh':user.branch)+'</strong><br>'+esc(user.email)+'<br><a target="_top" href="/signout-with-chatgpt?return_to=%2F">Đăng xuất</a>'
+  $('sync').hidden=false
+}
+function renderNav() {
+  const entries=[['recruitment','TUYỂN SINH'],['courses','KHOÁ HỌC'],['students','HỌC VIÊN'],['tuition','HỌC PHÍ']]
+  if (state.data.user.admin) entries.push(['branches','Chi nhánh & tài khoản'])
+  const view=state.view==='dossier'?state.dossier?.from:state.view
+  const active=view==='roster'?state.rosterFrom:view
+  $('nav').innerHTML=entries.map(([id,label])=>'<button type="button" data-action="view" data-id="'+id+'" '+
+    (active===id?'aria-current="page"':'')+'>'+label+'</button>').join('')
+}
+function render() {
+  renderNav()
+  const {courses,user}=state.data
+  if (state.view==='recruitment') {
+    renderRecruitment(courses)
+  } else if (state.view==='courses') {
+    $('screen').innerHTML=heading('KHOÁ HỌC','',user.admin?button('+ Tạo khóa học','course','','primary'):'')+
+      '<div class="panel courses-panel"><div class="tools"><input type="search" id="query" placeholder="Tìm tên hoặc mã khóa" aria-label="Tìm tên hoặc mã khóa">'+
+      '<select id="category" aria-label="Lọc theo hạng">'+option('','Tất cả hạng',state.category)+categories.map(c=>option(c,c,state.category)).join('')+'</select></div>'+
+      table(courseHeaders(user),'list')+'</div>'
+    $('category').onchange=event=>{state.category=event.target.value;drawRows()}
+  } else if (state.view==='roster') {
+    const course=courses.find(item=>item.id===state.rosterCourse)
+    if(!course) {state.view='courses';render();return}
+    $('screen').innerHTML='<header class="heading roster-heading"><div class="roster-heading-content">'+
+      '<p class="roster-heading-label">Danh sách học viên</p><h1>'+esc(course.name)+'</h1>'+
+      '<p class="roster-course-meta">'+gradeTag(course.category)+'<span>Mã khoá '+esc(course.code)+'</span></p></div>'+
+      button(state.rosterFrom==='recruitment'?'Về TUYỂN SINH':'Về KHOÁ HỌC','view',state.rosterFrom)+'</header>'+
+      '<div class="panel roster-panel">'+courseRosterFilters()+
+      '<p class="roster-meta" id="rosterStatus" role="status">Đang tải danh sách…</p>'+table(rosterHeaders,'list')+'</div>'
+    loadCourseRoster(course)
+  } else if (state.view==='dossier') {
+    loadDossier()
+  } else if (state.view==='tuition') {
+    renderTuition()
+  } else if (state.view==='students') {
+    const course=courses.find(c=>c.id===state.admissionFilter.course)
+    $('screen').innerHTML=heading('HỌC VIÊN','Danh sách hồ sơ theo thứ tự tiếp nhận, mới nhất ở đầu.',button('+ Thêm hồ sơ mới','student','','primary'))+
+      '<div class="panel admissions-panel">'+admissionFilters()+schedulePreview(course)+table(admissionListHeaders,'list')+'</div>'
+    bindAdmissionFilters()
+    loadStudents()
+  } else {
+    $('screen').innerHTML=heading('Chi nhánh & tài khoản','Cấp quyền nhập hồ sơ theo từng chi nhánh.',
+      '<div class="actions">'+button('+ Thêm chi nhánh','branch','','')+(state.data.branches.length?button('+ Cấp tài khoản','member','','primary'):'')+'</div>')+
+      '<h2>Chi nhánh</h2><div class="panel">'+table(['Chi nhánh','Khóa được cấp','Thao tác'],'branches')+'</div>'+
+      '<h2>Tài khoản</h2><div class="panel">'+table(['Họ và tên','Email đăng nhập','Chi nhánh','Vai trò','Trạng thái','Thao tác'],'members')+'</div>'
+    drawBranches()
+  }
+  if ($('query')) {
+    $('query').value=state.query
+    $('query').oninput=event=>{state.query=event.target.value;drawRows()}
+  }
+  if (state.view==='courses') drawRows()
+}
+const recruitmentGrades=['A1','A','B.01','B','C1']
+function recruitmentMonths(courses) {
+  const groups=new Map()
+  for(const course of courses){
+    const start=course.details.student_start
+    if(!start) continue
+    const month=start.slice(0,7)
+    if(!groups.has(month)) groups.set(month,[])
+    groups.get(month).push(course)
+  }
+  return [...groups.entries()].sort(([left],[right])=>left.localeCompare(right)).map(([month,items])=>({
+    month,courses:items.sort((left,right)=>left.details.student_start.localeCompare(right.details.student_start)||left.name.localeCompare(right.name,'vi'))
+  }))
+}
+function monthTitle(month) {
+  const [year,number]=month.split('-')
+  return 'Tháng '+Number(number)+'/'+year
+}
+function recruitmentSeatStatus(course) {
+  const count=course.enrollment_count
+  const limit=course.details.planned_total
+  if(!limit) return {tone:'unknown',fill:0,count:count+'/—',label:'Chưa có sĩ số'}
+  const remaining=course.remaining
+  const tone=remaining===0?'full':remaining<=5?'few':'available'
+  const label=remaining===0?'Đã đủ suất':remaining<=5?'Còn '+remaining+' suất · Gần đủ':'Còn '+remaining+' suất'
+  return {tone,fill:Math.round(Math.min(count/limit,1)*100),count:count+'/'+limit,label}
+}
+function recruitmentBar(seats) {
+  return '<span class="recruitment-bar '+seats.tone+'" aria-hidden="true"><span style="width:'+seats.fill+'%"></span></span>'
+}
+function recruitmentMonthCard(group,selected) {
+  return '<button class="recruitment-month" type="button" aria-pressed="'+(group.month===selected)+
+    '" aria-label="'+monthTitle(group.month)+'" data-action="recruitment-month" data-id="'+esc(group.month)+'">'+
+    '<strong class="recruitment-month-title">'+monthTitle(group.month)+'</strong>'+
+    [...recruitmentGrades].reverse().map(grade=>{
+      const courses=group.courses.filter(course=>course.category===grade)
+      const chips=courses.slice(0,2).map(course=>{
+        const seats=recruitmentSeatStatus(course)
+        return '<span class="recruitment-chip '+seats.tone+'" title="'+esc(course.name+' · '+seats.count+' · '+seats.label)+'"><span class="recruitment-chip-line"><strong>'+
+          esc(course.name)+'</strong><small>'+seats.count+'</small></span>'+recruitmentBar(seats)+'</span>'
+      }).join('')
+      const more=courses.length-2
+      const overflow=more>0?'<span class="recruitment-chip-more" title="'+esc('Còn '+more+' khoá · Chọn tháng để xem đầy đủ')+'">+'+more+'</span>':''
+      return '<span class="recruitment-grade-row">'+gradeTag(grade)+'<span class="recruitment-chips">'+
+        (chips||'<span class="muted" aria-label="Chưa có khoá">—</span>')+overflow+'</span></span>'
+    }).join('')+'</button>'
+}
+function recruitmentCourseCard(course) {
+  const seats=recruitmentSeatStatus(course)
+  const dates=course.details
+  const fields=[['Khai giảng',dates.student_start],['Chốt khoá',dates.roster_date],['Sát hạch',dates.exam_date,'Ngày sát hạch dự kiến']]
+  return '<article class="recruitment-course '+seats.tone+'"><h3><button type="button" class="table-link" data-action="open" data-id="'+
+    esc(course.id)+'">'+esc(course.name)+'</button></h3><dl>'+fields.map(([label,date,description])=>
+      '<div><dt'+(description?' title="'+description+'" aria-label="'+description+'"':'')+'>'+label+':</dt><dd>'+formatDate(date)+'</dd></div>').join('')+
+    '</dl><div class="recruitment-count"><span>Đã đăng ký</span><strong>'+seats.count+'</strong></div>'+
+    recruitmentBar(seats)+'<p class="recruitment-capacity '+seats.tone+'">'+esc(seats.label)+'</p></article>'
+}
+function renderRecruitment(courses) {
+  const months=recruitmentMonths(courses)
+  const current=vietnamDate.format().slice(0,7)
+  const selected=months.find(group=>group.month===state.recruitmentMonth)||
+    months.find(group=>group.month>=current)||months.at(-1)
+  if(!selected){
+    $('screen').innerHTML=heading('TUYỂN SINH','')+
+      '<p class="panel empty">Chưa có khoá nào có ngày khai giảng web.</p>'
+    return
+  }
+  state.recruitmentMonth=selected.month
+  const legend=[['available','Đã đăng ký'],['empty-seat','Còn trống'],['few','Còn từ 1–5 suất'],['full','Đã đủ suất']]
+  $('screen').innerHTML=heading('TUYỂN SINH','')+
+    '<div class="recruitment-board"><section class="recruitment-months" aria-label="Chọn tháng khai giảng">'+
+    months.map(group=>recruitmentMonthCard(group,selected.month)).join('')+
+    '</section><section class="recruitment-detail panel" aria-labelledby="recruitmentMonthTitle">'+
+    '<header><h2 id="recruitmentMonthTitle" tabindex="-1">'+monthTitle(selected.month)+'</h2>'+
+    '<ul class="recruitment-legend">'+legend.map(([tone,label])=>'<li><span class="'+tone+'" aria-hidden="true"></span>'+label+'</li>').join('')+
+    '</ul></header><div class="recruitment-columns">'+recruitmentGrades.map(grade=>{
+      const cards=selected.courses.filter(course=>course.category===grade).map(recruitmentCourseCard).join('')
+      return '<div class="recruitment-column"><h3>'+gradeTag(grade)+'</h3>'+(cards||'<p class="recruitment-column-empty">Chưa có khoá</p>')+'</div>'
+    }).join('')+'</div></section></div>'
+}
+function schedulePreview(course) {
+  if (!course || !scheduleFields.some(([name]) => course.details[name])) return ''
+  return '<section class="course-group course-schedule schedule-preview"><h3>Thông tin khoá trên web</h3><dl>'+
+    scheduleFields.map(([name,label])=>'<div><dt>'+label+'</dt><dd>'+formatDate(course.details[name])+'</dd></div>').join('')+
+    '</dl></section>'
+}
+const dossierStatusHeader='Tình trạng hồ sơ'
+const rosterHeaders=['STT','Họ tên','CCCD','Giới tính','Ngày sinh','Nơi cư trú','GPLX','Địa điểm học','Nhân viên kinh doanh','Ngày tiếp nhận','Học phí',dossierStatusHeader,'Thao tác']
+const trainingDateHeaders=['Ngày khai giảng','Ngày bế giảng']
+function courseHeaders(user) {
+  return ['STT','Hạng','Tên khoá','Ngày khai giảng web','Ngày chốt hồ sơ','Ngày sát hạch dự kiến','Số lượng',
+    ...(user.sales?[]:trainingDateHeaders),...(user.admin?['Thao tác']:[])]
+}
+function compareCourseOpening(left,right,today) {
+  const a=left.details.student_start, b=right.details.student_start
+  if (!a||!b) return Number(!a)-Number(!b)||left.code.localeCompare(right.code,'vi')
+  const aUpcoming=a>=today, bUpcoming=b>=today
+  if (aUpcoming!==bUpcoming) return aUpcoming?-1:1
+  return (aUpcoming?a.localeCompare(b):b.localeCompare(a))||left.code.localeCompare(right.code,'vi')
+}
+function courseEnrollment(course) {
+  const count=course.enrollment_count
+  const limit=course.details.planned_total
+  if (!limit) return '<strong>'+count+'/—</strong><small>Chưa có sĩ số</small>'
+  const ratio=Math.min(count/limit,1)
+  const state=ratio===1?'full-capacity':ratio>=0.8?'near-capacity':''
+  const label='Số lượng '+count+' trên '+limit
+  const hint=course.pending_enrollment?'Chờ duyệt phiếu thu: '+course.pending_enrollment:
+    ratio===1?'Đã đủ sĩ số':ratio>=0.8?'Gần đầy':''
+  return '<div class="enrollment"><strong>'+count+'/'+limit+'</strong>'+
+    '<progress class="'+state+'" max="'+limit+'" value="'+Math.min(count,limit)+'" aria-label="'+label+'"></progress>'+
+    (hint?'<small>'+hint+'</small>':'')+'</div>'
+}
+function gradeTag(grade) {
+  return '<span class="grade-tag '+(categoryStyles[grade]||'')+'">'+esc(grade||'—')+'</span>'
+}
+function drawRows() {
+  const {courses,user}=state.data
+  const today=vietnamDate.format()
+  const filtered=courses.filter(course=>(!state.category||state.category===course.category)&&match(course.name,course.code))
+    .sort((left,right)=>compareCourseOpening(left,right,today))
+  $('list').innerHTML=filtered.map((course,index)=>{
+    const dates=course.details
+    const name='<button type="button" class="table-link" data-action="open" data-id="'+esc(course.id)+'">'+
+      esc(course.name)+'<small>Xem danh sách học viên</small></button>'
+    const cells=[index+1,gradeTag(course.category),name,formatDate(dates.student_start),formatDate(dates.roster_date),
+      formatDate(dates.exam_date),courseEnrollment(course)]
+    if (!user.sales) cells.push(formatDate(course.starts),formatDate(course.ends))
+    if (user.admin) cells.push(button('Sửa','course',course.id))
+    return '<tr class="course-row" data-action="open" data-id="'+esc(course.id)+'">'+cells.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>'
+  }).join('')||empty(courseHeaders(user).length,courses.length?'Không tìm thấy khóa phù hợp.':'Chưa có khóa học.')
+}
+function courseRosterFilters() {
+  const {location,agent}=state.rosterFilter
+  return '<div class="tools roster-tools" id="rosterFilters">'+
+    filterSelect('location','Địa điểm học',[['','Tất cả địa điểm'],...studyLocations.map(place=>[place,place])],location)+
+    filterSelect('agent','Nhân viên kinh doanh',[['','Tất cả nhân viên'],...(agent?[[agent,agent]]:[])],agent)+
+    '<button type="button" class="btn primary" id="exportRoster" disabled>Xuất Excel</button></div>'
+}
+function drawCourseRoster(students,course) {
+  const {user}=state.data
+  const canEdit=user.admin||course.accepting
+  const emptyMessage=students.length?'Không có học viên phù hợp với bộ lọc.':user.sales
+    ?'Chưa có hồ sơ được gán cho tài khoản này trong khoá.':'Chưa có hồ sơ học viên trong phạm vi được phép xem.'
+  const filtered=students.filter(student=>matchesLocationAndAgent(student,state.rosterFilter))
+  $('rosterStatus').textContent=filtered.length?filtered.length.toLocaleString('vi-VN')+' học viên':emptyMessage
+  $('list').innerHTML=filtered.map((student,index)=>{
+    const values=admissionFields(student,index)
+    const licenses=student.profile.licenses||[{number:student.license_number,category:student.license_category}]
+    const license=licenses.map(item=>[item.category,item.number].filter(Boolean).join(' · ')).filter(Boolean).join(', ')
+    const name='<button type="button" class="table-link" data-action="dossier" data-id="'+esc(student.id)+'">'+esc(student.full_name)+'</button>'
+    const cells=[index+1,name,maskedDocument(values[3]),esc(values[4]||'—'),formatDate(values[5]),esc(values[6]||'—'),
+      esc(license||'—'),esc(values[8]||'—'),esc(values[9]||'—'),formatDate(values[10]),tuitionBalanceCell(student),dossierStatusCell(student.dossier_status),studentOptions(student,canEdit)]
+    return '<tr>'+cells.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>'
+  }).join('')
+  const exportButton=$('exportRoster')
+  exportButton.disabled=!filtered.length
+  exportButton.onclick=()=>downloadAdmissionWorkbook(filtered,'Danh_sach_hoc_vien_'+course.code.replace(/[^a-z0-9._-]/gi,'_'))
+}
+async function loadCourseRoster(course) {
+  const request=++state.request
+  state.students=[]
+  try {
+    const students=await api('students?course='+encodeURIComponent(course.id))
+    if(request!==state.request||state.view!=='roster') return
+    state.students=students
+    const filters=$('rosterFilters')
+    const agents=filters.querySelector('[name="agent"]')
+    populateSalesAgents(agents,students)
+    filters.onchange=()=>{
+      state.rosterFilter={location:filters.querySelector('[name="location"]').value,agent:agents.value}
+      drawCourseRoster(students,course)
+    }
+    filters.onchange()
+  } catch(e) {
+    if(request===state.request&&state.view==='roster') {
+      $('rosterStatus').textContent=e.message
+      $('list').innerHTML=empty(rosterHeaders.length,button('Tải lại danh sách','open',course.id))
+    }
+  }
+}
+const maskedDocument = value => value?'•••• '+esc(value.slice(-4)):'—'
+const admissionHeaders=['STT','Hạng','Họ tên','CCCD','Giới tính','Ngày sinh','Nơi cư trú','Khóa','Địa điểm học','Nhân viên kinh doanh','Ngày tiếp nhận']
+const admissionListHeaders=[...admissionHeaders,'Học phí',dossierStatusHeader,'Thao tác']
+const dossierStatusCount = status => status.complete+'/'+status.total
+const dossierMissingText = status => status.missing.length?'Còn thiếu '+status.missing.join(', '):'Đã đủ hồ sơ'
+function dossierStatusCell(status) {
+  if(!status) return '<span class="muted">Chưa tải được tình trạng</span>'
+  return '<div class="dossier-list-status'+(status.missing.length?'':' complete')+'"><strong>'+dossierStatusCount(status)+'</strong>'+
+    '<small>'+esc(dossierMissingText(status))+'</small></div>'
+}
+const categoryStyles={'A':'tag-a','A1':'tag-a1','B.01':'tag-b01','B':'tag-b','C1':'tag-c1'}
+const vietnamDate=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'})
+function filterSelect(name,label,choices,selected) {
+  return '<label>'+label+'<select name="'+name+'">'+choices.map(([key,text])=>option(key,text,selected)).join('')+'</select></label>'
+}
+function admissionFilters() {
+  const filter=state.admissionFilter
+  const courseOptions=state.data.courses.map(course=>[course.id,course.name+' · '+course.code])
+  const options=(label,values)=>[['',label],...values.map(value=>[value,value])]
+  return '<form class="admission-filters" id="admissionFilters">'+
+    filterSelect('period','Ngày tiếp nhận',[['','Tất cả ngày'],['today','Hôm nay'],['range','Khoảng thời gian']],filter.period)+
+    '<div class="filter-range" id="filterRange" '+(filter.period==='range'?'':'hidden')+'>'+
+    input('from','Từ ngày',filter,{type:'date'})+input('to','Đến ngày',filter,{type:'date'})+'</div>'+
+    filterSelect('grade','Hạng',options('Tất cả hạng',Object.keys(categoryStyles)),filter.grade)+
+    filterSelect('course','Khóa',[['','Tất cả khóa'],...courseOptions],filter.course)+
+    filterSelect('location','Địa điểm học',options('Tất cả địa điểm',studyLocations),filter.location)+
+    filterSelect('agent','Nhân viên kinh doanh',options('Tất cả nhân viên',filter.agent?[filter.agent]:[]),filter.agent)+
+    input('keyword','Tìm học viên',filter,{type:'search',placeholder:'Tên, CCCD hoặc SĐT'})+
+    '<div class="actions filter-actions"><button class="btn primary" type="submit">Tra cứu</button>'+
+    '<button class="btn" type="button" id="exportAdmissions" disabled>Xuất Excel</button></div>'+
+    '<p id="filterStatus" class="hint full" role="status"></p></form>'
+}
+function bindAdmissionFilters() {
+  const form=$('admissionFilters')
+  const {period,from,to}=form.elements
+  const dateFields=()=>{
+    const range=period.value==='range'
+    $('filterRange').hidden=!range
+    from.required=to.required=range
+    if(!range) to.setCustomValidity('')
+  }
+  dateFields()
+  form.oninput=()=>{
+    dateFields()
+    to.setCustomValidity('')
+    $('exportAdmissions').disabled=true
+    $('filterStatus').textContent='Bấm Tra cứu để áp dụng bộ lọc.'
+  }
+  form.onsubmit=event=>{
+    event.preventDefault()
+    const filter=Object.fromEntries(new FormData(form))
+    if(filter.period==='range'&&filter.to<filter.from){
+      to.setCustomValidity('Đến ngày phải từ Từ ngày trở đi.')
+      to.reportValidity()
+      return
+    }
+    if(filter.period==='today') filter.from=filter.to=vietnamDate.format()
+    if(!filter.period) filter.from=filter.to=''
+    state.admissionFilter=filter
+    render()
+  }
+  $('exportAdmissions').onclick=exportAdmissions
+}
+function admissionMatches(student,filter) {
+  const received=student.received_at?vietnamDate.format(new Date(student.received_at)):''
+  const keyword=normalized(filter.keyword?.trim())
+  return (!filter.from||(received&&received>=filter.from))&&
+    (!filter.to||(received&&received<=filter.to))&&
+    (!filter.grade||student.course_category===filter.grade)&&
+    (!filter.course||student.course_id===filter.course)&&
+    matchesLocationAndAgent(student,filter)&&
+    (!keyword||[student.full_name,student.document,student.profile.phone].some(value=>normalized(value).includes(keyword)))
+}
+function matchesLocationAndAgent(student,filter) {
+  return (!filter.location||student.profile.locations?.includes(filter.location))&&
+    (!filter.agent||student.profile.sales_agent===filter.agent)
+}
+function admissionFields(student,index) {
+  const profile=student.profile
+  const received=student.received_at?vietnamDate.format(new Date(student.received_at)):''
+  return [index+1,student.course_category,student.full_name,student.document,profile.gender,
+    student.birth,[profile.residence_detail,student.address].filter(Boolean).join(', '),
+    student.course_name,profile.locations?.join(', '),profile.sales_agent,received]
+}
+function drawAdmissions() {
+  const courses=new Map(state.data.courses.map(course=>[course.id,course]))
+  const {admin}=state.data.user
+  const formatCell=value=>value?formatDate(value):'—'
+  const filter=state.admissionFilter
+  const students=state.students.filter(student=>admissionMatches(student,filter))
+  state.admissionResults=students
+  $('list').innerHTML=students.map((student,index)=>{
+    const values=admissionFields(student,index)
+    const cells=values.map((value,column)=>{
+      if(column===1) return gradeTag(values[1])
+      if(column===2) return '<button type="button" class="table-link" data-action="dossier" data-id="'+esc(student.id)+'">'+esc(value)+'</button>'
+      if(column===3) return maskedDocument(value)
+      if(column===5||column===10) return formatCell(value)
+      return esc(value||'—')
+    })
+    const course=courses.get(student.course_id)
+    return '<tr>'+cells.map(cell=>'<td>'+cell+'</td>').join('')+
+      '<td>'+tuitionBalanceCell(student)+'</td><td>'+dossierStatusCell(student.dossier_status)+'</td><td>'+studentOptions(student,admin||course?.accepting)+'</td></tr>'
+  }).join('')||empty(admissionListHeaders.length,'Không có hồ sơ phù hợp.')
+  const form=$('admissionFilters')
+  const current=Object.fromEntries(new FormData(form))
+  const changed=['period','grade','course','location','agent','keyword'].some(key=>(filter[key]||'')!==(current[key]||''))||
+    (current.period==='range'&&(current.from!==filter.from||current.to!==filter.to))
+  $('filterStatus').textContent=changed?'Bấm Tra cứu để áp dụng bộ lọc.':students.length.toLocaleString('vi-VN')+' hồ sơ'
+  $('exportAdmissions').disabled=changed||!students.length
+}
+function exportAdmissions() {
+  if($('exportAdmissions').disabled) return
+  downloadAdmissionWorkbook(state.admissionResults,'Danh_sach_tuyen_sinh')
+}
+function downloadAdmissionWorkbook(data,filename) {
+  if(!data.length) return
+  const header=[...admissionHeaders,'Học chung với ai','Ngày đăng ký học',dossierStatusHeader]
+  const rows=data.map((student,index)=>[
+    ...admissionFields(student,index),student.study_with_text,studyDays.filter(day=>student.profile.days?.includes(day)).join(', '),
+    student.dossier_status?dossierStatusCount(student.dossier_status)+' · '+dossierMissingText(student.dossier_status):'Chưa tải được tình trạng'
+  ])
+  const file=createAdmissionWorkbook(header,rows)
+  const url=URL.createObjectURL(file)
+  const link=document.createElement('a')
+  link.href=url
+  link.download=filename+'_'+vietnamDate.format()+'.xlsx'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+function populateSalesAgents(select,students) {
+  const current=select.value
+  const agents=[...new Set(students.map(student=>student.profile.sales_agent).filter(Boolean))]
+  if(current&&!agents.includes(current)) agents.push(current)
+  agents.sort((left,right)=>left.localeCompare(right,'vi'))
+  select.innerHTML=option('','Tất cả nhân viên',current)+agents.map(name=>option(name,name,current)).join('')
+}
+async function loadStudents() {
+  const request=++state.request
+  state.students=[]
+  state.admissionResults=[]
+  $('list').innerHTML=empty(admissionListHeaders.length,'Đang tải hồ sơ…')
+  try {
+    const students=await api('students')
+    if(request!==state.request||state.view!=='students') return
+    state.students=students
+    populateSalesAgents($('admissionFilters').elements.agent,students)
+    drawAdmissions()
+  } catch(e) {
+    if(request===state.request&&state.view==='students') $('list').innerHTML=empty(admissionListHeaders.length,esc(e.message))
+  }
+}
+const memberRole = role => role==='sales'?'Nhân viên kinh doanh':'Nhân viên chi nhánh'
+function dossierUrl(profile,item) {
+  const query=new URLSearchParams({course:profile.course,student:profile.id})
+  if(item){
+    query.set('item',item.key)
+    if(item.version) query.set('v',item.version)
+  }
+  return 'dossier?'+query
+}
+function dossierRow(profile,item) {
+  const label=esc(item.label)
+  const required=item.required?'<span class="required-mark" aria-label="Bắt buộc"> *</span>':''
+  const checkbox='<input type="checkbox" data-checklist="'+item.key+'" aria-label="'+label+'"'+
+    (item.complete?' checked':'')+(item.photo||!profile.canEdit?' disabled':'')+'>'
+  const url='/api/'+dossierUrl(profile,item)
+  const image=item.photo&&item.complete?'<a href="'+esc(url)+'" target="_blank" rel="noopener" aria-label="Xem ảnh '+label+
+    '"><img class="dossier-thumb" src="'+esc(url)+'" loading="lazy" alt=""></a>':''
+  const upload=profile.canEdit&&item.photo
+    ? '<input type="file" id="file-'+item.key+'" data-checklist="'+item.key+'" accept="image/jpeg,image/png,image/webp" hidden>'+
+      '<button type="button" class="btn quiet" data-choose-photo="'+item.key+'" aria-label="'+
+      (item.complete?'Đổi ảnh ':'Tải ảnh ')+label+'">'+(item.complete?'Đổi ảnh':'Tải ảnh')+'</button>'
+    : ''
+  return '<li class="dossier-item'+(item.complete?' dossier-checked':'')+'">'+checkbox+'<div class="dossier-label">'+
+    '<strong>'+label+required+'</strong><small>'+(item.complete?'Đã nộp':item.photo?'Chưa tải ảnh':'Chưa xác nhận')+
+    '</small></div><div class="dossier-item-actions">'+image+upload+'</div></li>'
+}
+function dossierSummary(items) {
+  const missing=items.filter(item=>!item.complete).map(item=>item.label)
+  const status={complete:items.length-missing.length,total:items.length,missing}
+  return '<strong>Tình trạng hồ sơ '+dossierStatusCount(status)+'</strong><p>'+esc(dossierMissingText(status))+'</p>'
+}
+function dossierPortrait(profile) {
+  const portrait=profile.items.find(item=>item.key==='portrait'&&item.complete)
+  return portrait?'<img src="/api/'+esc(dossierUrl(profile,portrait))+'" alt="Ảnh chân dung học viên">':
+    '<span aria-label="Chưa có ảnh chân dung">Chưa có ảnh</span>'
+}
+function renderDossier(profile) {
+  const screen=$('screen')
+  const student=profile.student
+  const received=student.received_at?vietnamDate.format(new Date(student.received_at)):''
+  const information=[
+    ['CCCD',student.document],['Số điện thoại',student.profile.phone],['Ngày sinh',formatDate(student.birth)],
+    ['Ngày tiếp nhận',formatDate(received)],['Khoá',student.course_name+' · '+student.course_code]
+  ]
+  state.students=[student]
+  screen.innerHTML=dossierBackButton()+
+    '<header class="panel dossier-card"><div id="dossierPortrait" class="dossier-portrait">'+dossierPortrait(profile)+'</div>'+
+    '<div class="dossier-info"><div class="dossier-identity"><h1>'+esc(student.full_name)+'</h1>'+gradeTag(student.course_category)+'</div>'+
+    '<dl>'+information.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+esc(value||'—')+'</dd></div>').join('')+
+    '</dl></div>'+button(profile.canEdit?'Sửa thông tin':'Xem thông tin','student',student.id)+'</header>'+
+    '<section class="panel dossier-checklist" aria-labelledby="dossierChecklist"><h2 id="dossierChecklist">Hồ sơ cần nộp</h2>'+
+    '<div id="dossierSummary" class="dossier-summary'+(profile.items.every(item=>item.complete)?' dossier-complete':'')+'" role="status">'+
+    dossierSummary(profile.items)+'</div><p id="dossierMessage" role="status" hidden></p>'+
+    '<ol>'+profile.items.map(item=>dossierRow(profile,item)).join('')+'</ol></section>'
+  const checklist=$('dossierChecklist').parentElement
+  checklist.onclick=event=>{
+    const key=event.target.closest('[data-choose-photo]')?.dataset.choosePhoto
+    if(key) $('file-'+key).click()
+  }
+  checklist.onchange=event=>saveDossierItem(profile,event.target,checklist)
+}
+function dossierBackButton() {
+  const label=state.dossier?.from==='roster'?'Về danh sách học viên':'Về HỌC VIÊN'
+  return '<div class="dossier-back">'+button(label,'dossier-back')+'</div>'
+}
+async function loadDossier() {
+  const profile=state.dossier
+  if(!profile) return
+  const request=++state.request
+  $('screen').innerHTML=dossierBackButton()+'<p role="status">Đang tải hồ sơ học viên…</p>'
+  try {
+    const data=await api(dossierUrl(profile))
+    if(request!==state.request||state.view!=='dossier') return
+    renderDossier({...profile,...data})
+  } catch(e) {
+    if(request===state.request&&state.view==='dossier'){
+      $('screen').innerHTML=dossierBackButton()+'<p role="alert">'+esc(e.message)+'</p>'+button('Tải lại','dossier-retry')
+    }
+  }
+}
+async function saveDossierItem(profile,control,checklist) {
+  const item=profile.items.find(entry=>entry.key===control.dataset.checklist)
+  if(!item||!profile.canEdit||checklist.getAttribute('aria-busy')==='true') return
+  const photo=item.photo?control.files[0]:null
+  if(item.photo&&!photo) return
+  const message=$('dossierMessage')
+  message.hidden=false
+  if(photo&&photo.size>5*1024*1024){
+    message.textContent='Ảnh vượt quá 5 MB.'
+    control.value=''
+    return
+  }
+  message.textContent=item.photo?'Đang tải ảnh…':'Đang lưu…'
+  const controls=[...checklist.querySelectorAll('input:not(:disabled),button:not(:disabled)')]
+  controls.forEach(field=>field.disabled=true)
+  checklist.setAttribute('aria-busy','true')
+  try {
+    const response=await fetch('/api/'+dossierUrl(profile,item),{method:'PUT',
+      headers:{'Content-Type':item.photo?photo.type:'text/plain'},
+      body:item.photo?photo:String(control.checked)})
+    const payload=await response.json()
+    if(!response.ok) throw new Error(payload.error||'Không lưu được mục hồ sơ.')
+    if(!checklist.isConnected) return
+    Object.assign(item,payload)
+    const row=control.closest('li')
+    const index=[...checklist.querySelectorAll('li')].indexOf(row)
+    row.outerHTML=dossierRow(profile,item)
+    const newRow=checklist.querySelectorAll('li')[index]
+    newRow.querySelector(item.photo?'[data-choose-photo]':'input')?.focus({preventScroll:true})
+    if(item.key==='portrait') $('dossierPortrait').innerHTML=dossierPortrait(profile)
+    $('dossierSummary').innerHTML=dossierSummary(profile.items)
+    $('dossierSummary').classList.toggle('dossier-complete',profile.items.every(entry=>entry.complete))
+    message.hidden=true
+  } catch(e) {
+    if(checklist.isConnected){
+      message.textContent=e.message
+      if(item.photo) control.value=''
+      else control.checked=item.complete
+    }
+  } finally{
+    checklist.removeAttribute('aria-busy')
+    controls.forEach(field=>field.disabled=false)
+  }
+}
+function drawBranches() {
+  const {branches,members,access,courses}=state.data
+  $('branches').innerHTML=branches.map(b=>'<tr><td><strong>'+esc(b.name)+'</strong></td><td>'+esc(courses.filter(c=>access.some(a=>a.branch_id===b.id&&a.course_id===c.id)).map(c=>c.name).join(', ')||'Chưa cấp khóa')+'</td><td>'+button('Sửa quyền','branch',b.id)+'</td></tr>').join('')||empty(3,'Chưa có chi nhánh.')
+  $('members').innerHTML=members.map(m=>'<tr><td>'+esc(m.name)+'</td><td>'+esc(m.email)+'</td><td>'+esc(m.branch)+'</td><td>'+memberRole(m.role)+'</td><td>'+status(m.active,'Đã cấp quyền','Đã khóa')+'</td><td>'+button('Sửa','member',m.email)+'</td></tr>').join('')||empty(6,'Chưa có tài khoản chi nhánh.')
+}
+const labelText = (label,required) => '<span class="field-title">'+label+(required?'<span class="required-mark" aria-hidden="true"> *</span>':'')+'</span>'
+const help = hint => hint?'<small class="hint">'+hint+'</small>':''
+const input = (name,label,data,opts={}) => '<label class="'+(opts.full?'full':'')+'">'+labelText(label,opts.required)+
+  '<input name="'+name+'" type="'+(opts.type||'text')+'" value="'+esc(data[name])+'"'+
+  (opts.required?' required':'')+(opts.readonly?' readonly':'')+
+  (opts.min!==undefined?' min="'+opts.min+'"':'')+(opts.max!==undefined?' max="'+opts.max+'"':'')+
+  (opts.list?' list="'+opts.list+'"':'')+(opts.placeholder?' placeholder="'+esc(opts.placeholder)+'"':'')+' maxlength="'+(opts.limit||200)+'">'+help(opts.hint)+'</label>'
+const select = (name,label,options,opts={}) => '<label class="'+(opts.full?'full':'')+'">'+labelText(label,true)+
+  '<select name="'+name+'" required>'+options+'</select>'+help(opts.hint)+'</label>'
+const textarea = (name,label,data) => '<label class="full">'+label+'<textarea name="'+name+'" rows="2" maxlength="1000">'+esc(data[name])+'</textarea></label>'
+const check = (name,label,checked) => '<label class="full"><span><input type="checkbox" name="'+name+'" '+(checked?'checked':'')+'> '+label+'</span></label>'
+function courseForm(course,id) {
+  const record = { ...course, ...course.details }
+  record.training_mode ||= 'in-person'
+  record.training_system = record.category ? 'Đào tạo mới' : ''
+  const dateInput = {type:'date'}
+  const requiredDate = {...dateInput,required:true}
+  const required = {required:true}
+  const info = input('code','Mã khóa học',record,{...required,limit:60,hint:'Gợi ý theo mã cơ sở đào tạo 82004. Anh có thể sửa.'})+
+    input('name','Tên khóa học',record,required)+
+    select('category','Hạng đào tạo',option('','Chọn hạng',record.category)+categories.map(c=>option(c,c,record.category)).join(''))+
+    input('training_system','Hệ đào tạo',record,{readonly:true,placeholder:'—',hint:'Tự hiện theo hạng đào tạo đã chọn.'})+
+    select('training_mode','Hình thức đào tạo',Object.entries(trainingModes).map(([key,label])=>option(key,label,record.training_mode)).join(''),{full:true})+
+    input('decision_number','Số quyết định khai giảng',record,{limit:80})+
+    input('decision_date','Ngày quyết định khai giảng',record,dateInput)+
+    input('starts','Ngày khai giảng',record,{...requiredDate,hint:'Ngày dùng cho báo cáo. Ngày hiện trên lịch học viên được đặt ở phần bên dưới.'})+
+    input('ends','Ngày bế giảng',record,requiredDate)+
+    input('theory_test','Ngày kiểm tra lý thuyết dự kiến',record,dateInput)+
+    input('practice_test','Ngày kiểm tra thực hành dự kiến',record,dateInput)+
+    input('planned_total','Tổng số học viên',record,{type:'number',required:!id||record.planned_total!=null,min:1,max:999999,
+      placeholder:'Ví dụ 30',hint:'Sĩ số dự kiến của khóa.'})+
+    input('duration','Thời gian đào tạo (ngày)',record,{type:'number',required:true,min:1,placeholder:'Ví dụ 90',
+      hint:'Tính cả ngày khai giảng và bế giảng. Nhập số ngày để tự tính ngày bế giảng.'})+
+    input('report_number','Số báo cáo',record,{limit:80})+
+    input('report_date','Ngày báo cáo',record,dateInput)+textarea('note','Ghi chú',record)
+  const schedule = scheduleFields.map(([name,label,hint])=>input(name,label,record,{...dateInput,hint})).join('')
+  const accepting = record.accepting ? '1' : '0'
+  return '<section class="course-group course-info"><h3>Thông tin khóa đào tạo</h3><div class="form-grid">'+info+'</div></section>'+
+    '<section class="course-group course-schedule"><h3>Thông tin khoá trên web</h3><div class="form-grid">'+schedule+'</div></section>'+
+    '<div class="form-grid">'+select('accepting','Trạng thái',option('1','Đang nhận hồ sơ',accepting)+option('0','Đã đóng nhận hồ sơ',accepting))+'</div>'
+}
+function bindCourseFields(form) {
+  const {category,training_system,starts,ends,duration} = form.elements
+  const populateDuration = () => {
+    const days = (ends.valueAsNumber-starts.valueAsNumber)/calendarDay+1
+    duration.value = days >= 1 ? days : ''
+    ends.setCustomValidity(ends.value && starts.value && ends.value < starts.value
+      ? 'Ngày bế giảng phải từ ngày khai giảng trở đi.' : '')
+  }
+  let enteredDuration = false
+  const populateEnd = () => {
+    if (!starts.value || !duration.value || !duration.validity.valid) return
+    const date = new Date(starts.valueAsNumber+(duration.valueAsNumber-1)*calendarDay)
+    const isoDate = Number.isFinite(date.valueOf()) ? date.toISOString().split('T')[0] : ''
+    ends.value = isoDate.length===10 ? isoDate : ''
+    ends.setCustomValidity('')
+  }
+  category.onchange = () => { training_system.value = category.value ? 'Đào tạo mới' : '' }
+  starts.oninput = () => { if (enteredDuration) populateEnd(); else populateDuration() }
+  ends.oninput = () => { enteredDuration=false; populateDuration() }
+  duration.oninput = () => { enteredDuration=true; populateEnd() }
+  populateDuration()
+}
+const studyLocations = ['Trung tâm tại Cai Lậy','Văn phòng Mỹ Tho','Văn phòng Sa Đéc','Văn phòng Quận 7','Học với GVLK']
+const studyDays = ['Thứ 2','Thứ 3','Thứ 4','Thứ 5','Thứ 6','Thứ 7','Chủ nhật']
+const licenseCategories = ['A1','A','B1','B.01','B','C1','C','D1','D2','D','BE','C1E','CE','D1E','D2E','DE','A2','A3','A4','B2','E','F']
+const dateField={type:'date'}
+const optionalSelect = (name,label,options,value,emptyLabel) => '<label>'+labelText(label,false)+'<select name="'+name+'">'+
+  option('',emptyLabel,value)+[...new Set([...options,...(value?[value]:[])])].map(item=>option(item,item,value)).join('')+'</select></label>'
+const group = (title,contents) => '<details class="student-group" open><summary>'+title+'</summary><div class="student-group-body">'+contents+'</div></details>'
+const checkboxList = (name,label,items,values=[]) => '<fieldset class="full checks"><legend>'+label+'</legend><div>'+
+  items.map(item=>'<label><input type="checkbox" name="'+name+'" value="'+esc(item)+'" '+(values.includes(item)?'checked':'')+'> '+esc(item)+'</label>').join('')+'</div></fieldset>'
+const identityAuthority = 'Cục Cảnh sát quản lý hành chính về trật tự xã hội'
+function courseAvailability(course) {
+  if (!course.accepting&&!state.data.user.admin) return 'Đã đóng nhận hồ sơ'
+  if (course.remaining===null) return 'Chưa thiết lập sĩ số'
+  if (course.remaining===0) return 'Đã đủ sĩ số'
+  return ''
+}
+function salesAssignmentFields(record) {
+  const {user,salesPeople}=state.data
+  if(user.sales) return input('sales_agent','Nhân viên kinh doanh',{sales_agent:user.name},{readonly:true})
+  const accounts=[['','Chưa gán tài khoản'],...salesPeople.map(person=>[
+    person.email,person.name+' · '+(person.branch?person.branch+' · ':'')+person.email
+  ])]
+  if(record.sales_email&&!accounts.some(([email])=>email===record.sales_email)){
+    accounts.push([record.sales_email,record.sales_agent||record.sales_email])
+  }
+  return filterSelect('sales_email','Tài khoản nhân viên kinh doanh',accounts,record.sales_email||'')+
+    input('sales_agent','Tên NV kinh doanh nếu chưa gán tài khoản',record,{limit:160})
+}
+function studentForm(student,course,readonly) {
+  const record={nationality:'Việt Nam',...student,...student.profile}
+  record.received_by=student.received_by||state.data.user.name
+  record.registration_date=student.id?(record.registration_date||''):vietnamDate.format()
+  const courseField=student.id
+    ? input('course_label','Khóa đào tạo',{course_label:course.name+' · '+course.code},{readonly:true})
+    : '<label>'+labelText('Khóa đào tạo',true)+'<select name="course_id" required autofocus>'+
+      option('','Chọn khóa đào tạo','')+state.data.courses.map(item=>{
+        const unavailable=courseAvailability(item)
+        const seats=unavailable||'Còn '+item.remaining+' chỗ'
+        return '<option value="'+esc(item.id)+'" '+(unavailable?'disabled':'')+'>'+esc(item.name+' · '+item.code+' · '+seats)+'</option>'
+      }).join('')+'</select></label>'
+  const scan=readonly?'':'<div id="scan-zone" class="scan-zone full"><div><strong>Quét ảnh CCCD để điền nhanh</strong>'+
+    '<small>Chọn hoặc kéo ảnh mặt trước có mã QR. Ảnh được đọc trên thiết bị.</small><small id="scan-status" role="status"></small></div>'+
+    '<input id="cccd-image" type="file" accept="image/jpeg,image/png" hidden><button class="btn quiet" data-student-action="scan" type="button">Chọn ảnh CCCD</button></div>'
+  const noSeats=!student.id&&!state.data.courses.some(item=>!courseAvailability(item))
+  return '<div class="form-grid student-course">'+courseField+
+    (noSeats?'<p class="hint full">Hiện chưa có khóa còn chỗ và đủ điều kiện tiếp nhận.</p>':'')+
+    '</div><div id="student-details" '+(student.id?'':'hidden')+'><div class="form-grid student-core">'+scan+
+    input('full_name','Họ và tên',record,{required:true})+
+    input('phone','Số điện thoại',record,{type:'tel',limit:30,hint:'Có thể để trống khi đã nhập CCCD.'})+
+    input('birth','Ngày sinh',record,{type:'date',required:true})+
+    optionalSelect('gender','Giới tính',['Nam','Nữ','Khác'],record.gender,'— Không chọn —')+
+    '<div id="minor-row" class="full minor-notice" hidden>'+check('confirm_minor','Xác nhận tiếp nhận học viên chưa đủ 18 tuổi',false)+'</div>'+
+    input('document','Số CCCD',record,{limit:30,hint:'12 số hoặc 9 số CMND cũ. Có thể để trống khi đã nhập số điện thoại.'})+
+    input('issued','Ngày cấp',record,dateField)+
+    input('issuing_authority','Nơi cấp',record,{limit:160,list:'issuers'})+
+    input('nationality','Quốc tịch',record,{limit:100,list:'nationalities'})+
+    input('identity_address','Địa chỉ CCCD',record,{full:true,limit:400})+
+    input('birthplace','Nơi đăng ký khai sinh',record,{limit:200,placeholder:'Xã/phường, tỉnh/thành phố'})+
+    input('birthplace_detail','Chi tiết (nơi đăng ký khai sinh)',record,{limit:400,placeholder:'Số nhà, đường…'})+
+    input('address','Nơi cư trú',record,{limit:400,placeholder:'Xã/phường, tỉnh/thành phố'})+
+    input('residence_detail','Chi tiết (nơi cư trú)',record,{limit:400,placeholder:'Số nhà, đường…'})+
+    input('registration_date','Ngày đăng ký học',record,dateField)+
+    '<datalist id="issuers"><option value="'+identityAuthority+'"><option value="Bộ Công an"></datalist>'+
+    '<datalist id="nationalities"><option value="Việt Nam"></datalist></div>'+
+    group('Giấy phép lái xe','<div id="licenses"></div><button class="btn quiet" type="button" data-student-action="license-add">+ Thêm GPLX</button>')+
+    group('Phân công & nhu cầu học','<div class="form-grid">'+checkboxList('locations','Địa điểm học',studyLocations,record.locations)+
+      checkboxList('days','Ngày học trong tuần',studyDays,record.days)+
+      input('study_with_text','Học chung với',{study_with_text:student.study_with_text},{full:true,limit:400})+'</div>')+
+    group('Tuyển sinh & quản lý','<div class="form-grid">'+salesAssignmentFields(record)+
+      input('received_by','Nhân viên tiếp nhận',record,{readonly:true})+textarea('note','Ghi chú',record)+'</div>')+'</div>'
+}
+function drawLicenses(licenses,readonly) {
+  const dateInput={type:'date'}
+  $('licenses').innerHTML=licenses.map((license,index)=>'<div class="license-card"><div class="row"><strong>GPLX '+(index+1)+'</strong>'+
+    (readonly?'':'<button type="button" class="btn quiet" data-student-action="license-remove" data-index="'+index+'">Xóa GPLX '+(index+1)+'</button>')+
+    '</div><div class="form-grid">'+input('number','Số GPLX',license,{limit:50})+
+    optionalSelect('category','Hạng GPLX',licenseCategories,license.category,'Chọn hạng…')+
+    input('passed','Ngày trúng tuyển',license,dateInput)+input('issued','Ngày cấp GPLX',license,dateInput)+
+    input('expires','Ngày hết hạn',license,dateInput)+input('issuer','Đơn vị cấp',license,{limit:160,list:'issuers'})+'</div></div>').join('')||
+    '<p class="muted">Chưa khai Giấy phép lái xe.</p>'
+}
+function readLicenses() {
+  return [...$('licenses').querySelectorAll('.license-card')].map(card=>
+    Object.fromEntries([...card.querySelectorAll('input, select')].map(field=>[field.name,field.value])))
+}
+function isMinor(birth) {
+  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'}).format()
+  return !!birth && String(Number(birth.slice(0,4))+18).padStart(4,'0')+birth.slice(4)>today
+}
+async function readIdentityImage(image,form,status) {
+  if (!image) return
+  if (!['image/jpeg','image/png'].includes(image.type) || image.size>15*1024*1024) {
+    status.textContent='Chọn ảnh JPG/PNG tối đa 15 MB.'
+    return
+  }
+  if (!window.BarcodeDetector || !(await BarcodeDetector.getSupportedFormats()).includes('qr_code')) {
+    status.textContent='Trình duyệt này chưa hỗ trợ quét QR từ ảnh. Anh có thể nhập tay.'
+    return
+  }
+  const bitmap=await createImageBitmap(image)
+  try {
+    const codes=await new BarcodeDetector({formats:['qr_code']}).detect(bitmap)
+    const digitsToDate=value=>/^\d{8}$/.test(value)?value.slice(4)+'-'+value.slice(2,4)+'-'+value.slice(0,2):''
+    const fields=codes.map(code=>code.rawValue.split('|')).find(parts=>parts.length>=7&&/^\d{12}$/.test(parts[0])&&digitsToDate(parts[3]))
+    if (!fields) {status.textContent='Chưa đọc được mã QR CCCD. Hãy thử ảnh rõ hơn hoặc nhập tay.';return}
+    if(!form.contains(status)) return
+    const [document,,full_name,birth,gender,identity_address,issued]=fields
+    const values={document,full_name,birth:digitsToDate(birth),gender,identity_address,issued:digitsToDate(issued)}
+    for(const [name,value] of Object.entries(values)){
+      const field=form.querySelector('.student-core [name="'+name+'"]')
+      if(value && !field.value) field.value=value
+    }
+    form.elements.birth.dispatchEvent(new Event('input'))
+    status.textContent='Đã đọc mã QR. Kiểm tra lại thông tin đã điền.'
+  } finally {bitmap.close()}
+}
+function bindStudentFields(form,student,readonly) {
+  const profile=student.profile||{}
+  const licenses=profile.licenses||((student.license_number||student.license_category)?
+    [{number:student.license_number,category:student.license_category}]:[])
+  drawLicenses(licenses,readonly)
+  const birth=form.elements.birth
+  const checkbox=form.elements.confirm_minor
+  birth.oninput=()=>{
+    const minor=isMinor(birth.value)
+    $('minor-row').hidden=!minor||readonly
+    checkbox.required=minor&&!readonly
+    if(!minor) checkbox.checked=false
+  }
+  birth.oninput()
+  const courseField=form.elements.course_id
+  if(courseField) courseField.onchange=()=>{
+    const selected=state.data.courses.find(item=>item.id===courseField.value)
+    const ready=selected&&!courseAvailability(selected)
+    $('student-details').hidden=!ready
+    $('save').hidden=!ready
+    $('error').textContent=''
+  }
+  const scan=$('scan-zone')
+  if(!scan) return
+  const picker=$('cccd-image')
+  const status=$('scan-status')
+  let reading=false
+  const read=async image=>{
+    if(!image||reading) return
+    reading=true
+    status.textContent='Đang đọc mã QR…'
+    try{await readIdentityImage(image,form,status)}
+    catch{status.textContent='Không đọc được ảnh này. Anh có thể thử ảnh khác hoặc nhập tay.'}
+    finally{reading=false}
+  }
+  picker.onchange=()=>{read(picker.files[0]);picker.value=''}
+  scan.ondragover=event=>event.preventDefault()
+  scan.ondrop=event=>{event.preventDefault();read(event.dataTransfer.files[0])}
+}
+function editor(kind,id) {
+  const {courses,branches,members,access,user}=state.data
+  let record, html, studentCourse, readonly=false
+  const required={required:true}
+  if(kind==='course'){
+    record=courses.find(c=>c.id===id)||{accepting:1,code:state.data.suggestedCode,details:{}}
+    html=courseForm(record,id)
+  }else if(kind==='student'){
+    record=state.students.find(s=>s.id===id)||{}
+    studentCourse=courses.find(course=>course.id===record.course_id)
+    if(id&&!studentCourse) return
+    readonly=!!studentCourse&&!user.admin&&!studentCourse.accepting
+    html=studentForm(record,studentCourse,readonly)
+  }else if(kind==='branch'){
+    record=branches.find(b=>b.id===id)||{}
+    html=input('name','Tên chi nhánh',record,{required:true,full:true})+
+      '<fieldset class="full"><legend>Khóa được phép nhập hồ sơ</legend>'+
+      (courses.map(c=>'<label><input type="checkbox" name="courses" value="'+esc(c.id)+'" '+(access.some(a=>a.branch_id===id&&a.course_id===c.id)?'checked':'')+'> '+esc(c.name+' · '+c.code)+'</label>').join('')||'<p class="muted">Chưa có khóa học để cấp quyền.</p>')+'</fieldset>'
+  }else{
+    record=members.find(m=>m.email===id)||{active:1}
+    html=input('name','Tên hiển thị',record,required)+input('email','Email đăng nhập ChatGPT',record,{type:'email',required:true,readonly:!!id})+
+      (id?'<label>Chi nhánh<input readonly value="'+esc(record.branch)+'"></label>':select('branch_id','Chi nhánh',option('','Chọn chi nhánh','')+branches.map(b=>option(b.id,b.name,record.branch_id)).join('')))+
+      select('role','Vai trò',['staff','sales'].map(role=>option(role,memberRole(role),record.role||'staff')).join(''))+
+      check('active','Cho phép đăng nhập',record.active)
+  }
+  const labels={course:'khóa học',student:'hồ sơ học viên',branch:'chi nhánh',member:'tài khoản'}
+  const isStudent=kind==='student'
+  $('dialog').classList.toggle('course-dialog',kind==='course'||isStudent)
+  $('dialog').classList.toggle('student-dialog',isStudent)
+  $('editorSubtitle').hidden=!isStudent||!!id
+  $('save').textContent=isStudent&&!id?'Lập phiếu thu':'Lưu'
+  $('dialogTitle').textContent=kind==='course'?(id?'Sửa khóa':'Thêm khóa'):isStudent&&!id?'Tiếp nhận hồ sơ học viên':(readonly?'Xem ':id?'Sửa ':kind==='student'?'Nhập ':kind==='member'?'Cấp ':'Tạo ')+labels[kind]
+  $('error').textContent=''
+  $('fields').innerHTML=html
+  $('fields').onclick=null
+  if(isStudent){
+    const form=$('editor')
+    $('fields').scrollTop=0
+    bindStudentFields(form,record,readonly)
+    $('fields').onclick=event=>{
+      const control=event.target.closest('[data-student-action]')
+      if(!control||readonly) return
+      const action=control.dataset.studentAction
+      if(action==='scan') { $('cccd-image').click(); return }
+      const licenses=readLicenses()
+      if(action==='license-add'){
+        if(licenses.length>=20) { $('error').textContent='Mỗi hồ sơ có thể nhập tối đa 20 GPLX.'; return }
+        licenses.push({})
+      }else licenses.splice(Number(control.dataset.index),1)
+      drawLicenses(licenses,false)
+      $('licenses').querySelector('.license-card:last-child input')?.focus()
+    }
+  }
+  if(kind==='course') { $('fields').scrollTop=0; bindCourseFields($('editor')) }
+  for(const field of $('fields').querySelectorAll('input,select,textarea')) if(readonly) field.disabled=true
+  $('save').hidden=readonly||(isStudent&&!id)
+  $('cancel').textContent=readonly?'Đóng':'Hủy'
+  $('editor').onsubmit=async event=>{
+    event.preventDefault()
+    if(readonly||$('save').disabled||$('save').hidden) return
+    const values=new FormData($('editor'))
+    const payload=Object.fromEntries(values)
+    if(kind==='course') payload.accepting=payload.accepting==='1'
+    if(kind==='branch') payload.courses=values.getAll('courses')
+    if(isStudent){
+      payload.course_id=id?record.course_id:payload.course_id
+      payload.locations=values.getAll('locations')
+      payload.days=values.getAll('days')
+      payload.licenses=readLicenses()
+      payload.issued=$('fields').querySelector('.student-core [name=issued]').value
+      payload.confirm_minor=values.has('confirm_minor')
+      payload.safe_time=record.safe_time||''
+    }
+    if(kind==='member'&&id){payload.edit=true;payload.branch_id=record.branch_id}
+    else if(id) payload.id=id
+    if(isStudent&&!id) { openReceiptForm(null,payload); return }
+    $('save').disabled=true
+    $('error').textContent=''
+    try {
+      await api(kind,payload)
+      $('dialog').close()
+      notify('Đã lưu '+labels[kind]+'.')
+      await refresh()
+      render()
+    } catch(e){
+      if($('dialog').open) $('error').textContent=e.message
+      else notify(e.message)
+    } finally { $('save').disabled=false }
+  }
+  $('dialog').showModal()
+}
+document.addEventListener('click',event=>{
+  const control=event.target.closest('[data-action]')
+  if(!control) return
+  const {action,id}=control.dataset
+  if(action==='fee-edit') {
+    editTuitionFee(id)
+  } else if(action==='receipt-new'||action==='receipt-history') {
+    const student=state.students.find(item=>item.id===id)
+    if(student) {
+      control.closest('details')?.removeAttribute('open')
+      if(action==='receipt-new') openReceiptForm(student,null)
+      else openReceiptHistory(student)
+    }
+  } else if(action==='receipt-approve') {
+    approveReceipt(control,id)
+  } else if(action==='recruitment-month'){
+    const monthScroll=control.closest('.recruitment-months').scrollTop
+    state.recruitmentMonth=id
+    renderRecruitment(state.data.courses)
+    $('screen').querySelector('.recruitment-months').scrollTop=monthScroll
+    if(window.matchMedia('(max-width: 850px)').matches){
+      $('recruitmentMonthTitle').focus()
+    }else{
+      $('screen').querySelector('.recruitment-month[aria-pressed="true"]')?.focus({preventScroll:true})
+    }
+  } else if(action==='dossier'){
+    const student=state.students.find(item=>item.id===id)
+    if(!student) return
+    state.dossier={id:student.id,course:student.course_id,from:state.view}
+    state.view='dossier'
+    render()
+    window.scrollTo(0,0)
+  } else if(action==='dossier-back'){
+    state.view=state.dossier.from
+    state.dossier=null
+    render()
+  } else if(action==='dossier-retry'){
+    loadDossier()
+  } else if(action==='view'||action==='open'){
+    state.dossier=null
+    if(action==='open'&&state.view!=='roster') state.rosterFrom=state.view==='recruitment'?'recruitment':'courses'
+    state.view=action==='open'?'roster':id
+    if(action!=='open'||state.rosterCourse!==id) state.rosterFilter={}
+    state.rosterCourse=action==='open'?id:''
+    state.admissionFilter={}
+    state.query=''
+    render()
+    if(action==='open'){
+      const title=$('screen').querySelector('h1')
+      title.tabIndex=-1
+      title.focus({preventScroll:true})
+      window.scrollTo(0,0)
+    }
+  } else editor(action,id)
+})
+const formatMoney = value => Number(value).toLocaleString('vi-VN')+' đ'
+const paymentMethod = method => method==='bank'?'Chuyển khoản ngân hàng':'Tiền mặt'
+const receiptLink = (action,id,label) => '<a class="btn quiet" target="_blank" rel="noopener" href="/api/tuition/'+action+'?id='+encodeURIComponent(id)+'">'+label+'</a>'
+const tuitionFeeAmount = {type:'number',required:true,min:1,max:999999999}
+let tuitionViewRequest=0
+
+function studentOptions(student,canEdit) {
+  return '<details class="student-options"><summary aria-label="Tùy chọn học viên">⋮ <span>Tùy chọn</span></summary>'+
+    '<div>'+button(canEdit?'Sửa học viên':'Xem học viên','student',student.id)+
+    button('Phiếu thu','receipt-history',student.id)+button('Lập phiếu thu','receipt-new',student.id)+'</div></details>'
+}
+function renderTuition() {
+  const request=++tuitionViewRequest
+  $('screen').innerHTML=heading('HỌC PHÍ','')+
+    '<div id="fee-catalog"><p role="status">Đang tải mức thu…</p></div>'+
+    '<h2>Phiếu thu chờ duyệt</h2><div id="pending-receipts"><p role="status">Đang tải phiếu…</p></div>'
+  const current=()=>state.view==='tuition'&&tuitionViewRequest===request
+  api('tuition/fees').then(fees=>{
+    if (!current()) return
+    state.tuitionFees=fees
+    drawTuitionCatalog()
+  }).catch(error=>{if(current()) $('fee-catalog').textContent=error.message})
+  api('tuition/pending').then(receipts=>{
+    if (current()) $('pending-receipts').innerHTML=receiptTable(receipts,true)
+  }).catch(error=>{if(current()) $('pending-receipts').textContent=error.message})
+}
+function drawTuitionCatalog() {
+  const admin=state.data.user.admin
+  const fees=state.tuitionFees
+  $('fee-catalog').innerHTML='<div class="panel tuition-panel">'+table(
+    ['Hạng đào tạo','Mức học phí',...(admin?['Thao tác']:[])],'tuition-fee-rows')+'</div>'
+  $('tuition-fee-rows').innerHTML=categories.map(grade=>{
+    const fee=fees.find(item=>item.category===grade)
+    const action=fee?.fixed?'Cố định':button(fee?'Sửa':'Thiết lập','fee-edit',grade)
+    return '<tr><th scope="row">'+esc(grade)+'</th><td>'+(fee?.active?formatMoney(fee.amount):'Chưa thiết lập')+
+      '</td>'+(admin?'<td>'+action+'</td>':'')+'</tr>'
+  }).join('')
+}
+function openPaymentDialog(title,html,submitLabel='') {
+  const dialog=$('payment-dialog'), form=$('payment-form')
+  form.onsubmit=null
+  $('payment-title').textContent=title
+  $('payment-error').textContent=''
+  $('payment-fields').innerHTML=html
+  $('payment-fields').scrollTop=0
+  $('payment-save').textContent=submitLabel
+  $('payment-save').hidden=!submitLabel
+  $('payment-save').disabled=false
+  $('payment-close').disabled=false
+  if (!dialog.open) dialog.showModal()
+}
+function editTuitionFee(grade) {
+  const current=state.tuitionFees.find(fee=>fee.category===grade)||{name:'Học phí hạng '+grade,active:1}
+  if (current.fixed) return
+  openPaymentDialog('Học phí hạng '+grade,
+    '<div class="form-grid">'+input('name','Tên học phí',current,{required:true,limit:120})+
+    input('amount','Số tiền (đồng)',current,tuitionFeeAmount)+check('active','Đang áp dụng',current.active)+'</div>','Lưu học phí')
+  $('payment-form').onsubmit=async event=>{
+    event.preventDefault()
+    const data=new FormData(event.currentTarget)
+    const save=$('payment-save')
+    save.disabled=true
+    $('payment-close').disabled=true
+    $('payment-error').textContent=''
+    try {
+      await api('tuition/fee',{id:current.id,category:grade,name:data.get('name'),amount:Number(data.get('amount')),active:data.has('active')})
+      $('payment-dialog').close()
+      renderTuition()
+      notify('Đã lưu mức học phí.')
+    } catch(error) { $('payment-error').textContent=error.message }
+    finally { save.disabled=false; $('payment-close').disabled=false }
+  }
+}
+function receiptTable(receipts,showStudent) {
+  if (!receipts.length) return '<p class="muted">'+(showStudent?'Không có phiếu chờ duyệt.':'Học viên chưa có phiếu thu.')+'</p>'
+  return '<div class="panel scroll"><table><thead><tr><th scope="col">Số phiếu</th>'+
+    (showStudent?'<th scope="col">Học viên / khóa</th>':'')+
+    '<th scope="col">Số tiền</th><th scope="col">Hình thức</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th>'+
+    '</tr></thead><tbody>'+receipts.map(receipt=>'<tr><td><strong>'+esc(receipt.number)+'</strong><br>'+formatDate(receipt.issued_on)+'</td>'+
+    (showStudent?'<td>'+esc(receipt.payer.name)+'<br>'+esc(receipt.payer.course)+'</td>':'')+
+    '<td>'+formatMoney(receipt.amount)+'</td><td>'+paymentMethod(receipt.method)+'</td><td>'+
+    status(receipt.approved_at,'Đã duyệt','Chờ duyệt')+
+    (receipt.intake&&!receipt.approved_at?'<br><small>Chờ vào khóa</small>':'')+'</td><td><div class="receipt-actions">'+
+    receiptLink('print',receipt.id,'In phiếu thu')+(receipt.has_proof?receiptLink('proof',receipt.id,'Ủy nhiệm chi'):'')+
+    (!receipt.approved_at&&state.data.user.admin&&showStudent?button('Duyệt','receipt-approve',receipt.id,'primary'):'')+
+    '</div></td></tr>').join('')+'</tbody></table></div>'
+}
+async function openReceiptHistory(student) {
+  openPaymentDialog('Phiếu thu · '+student.full_name,'<p role="status">Đang tải phiếu thu…</p>')
+  const fields=$('payment-fields'), opening=fields.firstElementChild
+  try {
+    const receipts=await api('tuition/receipts?id='+encodeURIComponent(student.id))
+    if ($('payment-dialog').open&&fields.firstElementChild===opening) {
+      fields.innerHTML='<div class="row receipt-history-heading"><span>'+esc(student.course_name)+'</span>'+
+        button('+ Lập phiếu thu','receipt-new',student.id,'primary')+'</div>'+receiptTable(receipts,false)
+    }
+  } catch(error) {
+    if (fields.firstElementChild===opening) fields.textContent=error.message
+  }
+}
+async function approveReceipt(control,id) {
+  if (!window.confirm('Duyệt phiếu thu này? Hồ sơ tiếp nhận mới sẽ được đưa vào danh sách khóa sau khi duyệt.')) return
+  control.disabled=true
+  try {
+    await api('tuition/approve?id='+encodeURIComponent(id),{})
+    renderTuition()
+    notify('Đã duyệt phiếu thu.')
+  } catch(error) { notify(error.message); control.disabled=false }
+}
+function paymentSalesField(student,application) {
+  const {user,salesPeople}=state.data
+  const assigned=student?.sales_email
+  const chosen=application?.sales_email||assigned||''
+  if (user.sales||assigned) {
+    return '<label class="full">NV kinh doanh<input readonly value="'+esc(user.sales?user.name:(student.profile.sales_agent||assigned))+'"></label>'
+  }
+  return '<label class="full">NV kinh doanh<select name="sales_email">'+option('','— Chưa gán —',chosen)+
+    salesPeople.map(person=>option(person.email,person.name+(user.admin&&person.branch?' · '+person.branch:''),chosen)).join('')+'</select>'+
+    help('Có thể gán nhân viên kinh doanh cho hồ sơ này.')+'</label>'
+}
+const parsedReceiptMoney = value => Number(value.replace(/\./g,''))
+function receiptLineFields(kind,label,{name='',hint='',summary='',unavailable=false}={}) {
+  const disabled=unavailable?' disabled':''
+  return '<section class="receipt-line full">'+
+    '<label class="receipt-line-toggle"><input type="checkbox" id="select-'+kind+'"'+disabled+'> <strong>'+label+'</strong></label>'+
+    summary+'<fieldset id="details-'+kind+'" class="form-grid receipt-line-fields" aria-label="'+label+'" hidden disabled>'+
+    input(kind+'_name','Nội dung '+label.toLowerCase(),{[kind+'_name']:name},{required:true,limit:200,placeholder:hint})+
+    '<label>'+labelText('Số tiền '+label.toLowerCase()+' (đồng)',true)+'<input type="text" name="'+kind+'_amount" inputmode="numeric" required></label>'+
+    (kind==='tuition'?'<div class="full"><button type="button" class="btn quiet" id="receipt-deposit">Đặt cọc</button></div>':'')+
+    '</fieldset></section>'
+}
+function receiptFormItems(form) {
+  return ['tuition','other'].filter(kind=>$('select-'+kind).checked).map(kind=>({
+    kind,name:form.elements[kind+'_name'].value.trim(),amount:parsedReceiptMoney(form.elements[kind+'_amount'].value)
+  }))
+}
+const tuitionBalanceCell=student=>student.tuition_remaining==null?'—':
+  '<strong class="tuition-balance" title="Học phí còn phải đóng">'+formatMoney(student.tuition_remaining)+'</strong>'
+async function openReceiptForm(student,application) {
+  const course=state.data.courses.find(item=>item.id===(student?.course_id||application?.course_id))
+  if (!course) return
+  const name=student?.full_name||application.full_name
+  openPaymentDialog('Lập phiếu thu','<p role="status">Đang tải các khoản thu…</p>')
+  const fields=$('payment-fields'), opening=fields.firstElementChild
+  try {
+    const [fees,history]=await Promise.all([
+      api('tuition/fees'),student?api('tuition/receipts?id='+encodeURIComponent(student.id)):Promise.resolve([])
+    ])
+    if (!$('payment-dialog').open||fields.firstElementChild!==opening) return
+    drawReceiptForm(student,application,course,name,fees.find(fee=>fee.active&&fee.category===course.category)?.amount??null,history)
+  } catch(error) {
+    if (fields.firstElementChild===opening) fields.textContent=error.message
+  }
+}
+function drawReceiptForm(student,application,course,name,rate,history) {
+  const remaining=student?student.tuition_remaining:rate
+  const pending=student?.tuition_pending||0
+  const available=remaining==null?0:Math.max(0,remaining-pending)
+  const summary=rate===null?'<p class="hint">Hạng này chưa có mức học phí.</p>':
+    '<p class="hint">Mức học phí '+formatMoney(rate)+' · Còn phải đóng '+formatMoney(remaining)+'</p>'+
+    (pending?'<p class="hint">Học phí chờ duyệt '+formatMoney(pending)+' · Có thể thu thêm '+formatMoney(available)+'</p>':'')
+  openPaymentDialog('Lập phiếu thu','<p class="muted">Phiếu mới ở trạng thái chờ duyệt.'+
+    (application?' Học viên vào danh sách khóa sau khi duyệt phiếu.':'')+'</p>'+
+    '<div class="form-grid">'+input('payer_label','Người nộp tiền',{payer_label:name},{readonly:true})+
+    input('grade_label','Đóng cho hạng',{grade_label:'Hạng '+course.category+' · '+course.name},{readonly:true,required:true})+
+    paymentSalesField(student,application)+
+    receiptLineFields('tuition','Học phí',{name:'Học phí hạng '+course.category,summary,unavailable:available===0})+
+    receiptLineFields('other','Khoản thu khác',{hint:'Ví dụ: Tiền học vụ (sách, áo, thẻ) hoặc lệ phí thi'})+
+    '<div class="row receipt-total full"><strong>Tổng tiền</strong><strong id="receipt-total">0 đ</strong></div>'+
+    input('due_on','Hạn đóng phần còn lại',{due_on:history[0]?.due_on||''},{type:'date',full:true})+
+    select('method','Hình thức',option('cash','Tiền mặt','cash')+option('bank','Chuyển khoản ngân hàng','cash'),{full:true})+
+    '<label class="full" id="receipt-proof-label" hidden>Ủy nhiệm chi<input name="proof" type="file" accept="application/pdf,image/jpeg,image/png,image/webp">'+
+    help('Chấp nhận PDF, JPG, PNG hoặc WebP tối đa 5 MB.')+'</label></div>','Lập phiếu thu')
+  const form=$('payment-form')
+  const {method,proof}=form.elements
+  const transaction=crypto.randomUUID()
+  const updateTotal=()=>{
+    $('receipt-total').textContent=formatMoney(receiptFormItems(form).reduce((sum,line)=>sum+line.amount,0))
+  }
+  for (const kind of ['tuition','other']) {
+    const toggle=$('select-'+kind), details=$('details-'+kind), amount=form.elements[kind+'_amount']
+    toggle.onchange=()=>{
+      details.hidden=details.disabled=!toggle.checked
+      if (toggle.checked) form.elements[kind+'_name'].focus()
+      updateTotal()
+    }
+    amount.oninput=()=>{
+      const digits=amount.value.replace(/\D/g,'').slice(0,9)
+      amount.value=digits?Number(digits).toLocaleString('vi-VN'):''
+      updateTotal()
+    }
+  }
+  method.onchange=()=>{
+    const bank=method.value==='bank'
+    $('receipt-proof-label').hidden=!bank
+    proof.required=bank
+    if (!bank) proof.value=''
+  }
+  $('receipt-deposit').onclick=()=>{
+    form.elements.tuition_name.value='Đặt cọc học phí hạng '+course.category
+    form.elements.tuition_amount.focus()
+  }
+  form.onsubmit=async event=>{
+    event.preventDefault()
+    const save=$('payment-save')
+    if (save.disabled) return
+    const items=receiptFormItems(form)
+    const error=$('payment-error')
+    error.textContent=''
+    if (!items.length || items.some(item=>!item.name||!item.amount)) {
+      error.textContent='Chọn khoản thu và điền nội dung, số tiền lớn hơn 0 cho từng khoản.'
+      return
+    }
+    if (items.some(item=>item.kind==='tuition'&&item.amount>available)) {
+      error.textContent='Số tiền học phí vượt phần có thể thu.'
+      return
+    }
+    if (proof.files[0]?.size>5*1024*1024) { error.textContent='Tệp ủy nhiệm chi vượt quá 5 MB.'; return }
+    const sales=form.elements.sales_email
+    const payload={id:transaction,items,method:method.value,due_on:form.elements.due_on.value}
+    if (application) payload.student={...application,...(sales?{sales_email:sales.value}:{})}
+    else {
+      payload.student_id=student.id
+      if (sales) payload.sales_email=sales.value
+    }
+    const body=new FormData()
+    body.set('receipt',JSON.stringify(payload))
+    if (method.value==='bank'&&proof.files[0]) body.set('proof',proof.files[0])
+    save.disabled=true
+    $('payment-close').disabled=true
+    try {
+      const response=await fetch('/api/tuition/receipt',{method:'POST',body})
+      const result=await response.json()
+      if (!response.ok) throw new Error(result.error||'Không thể lập phiếu thu.')
+      if (application) $('dialog').close()
+      openPaymentDialog('Phiếu thu '+result.number,
+        '<p class="receipt-notice">Đã lập phiếu · '+(result.approved_at?'Đã duyệt':'Chờ duyệt')+'</p>'+
+        '<p>'+esc(result.payer.name)+' · '+esc(result.payer.course)+' · <strong>'+formatMoney(result.amount)+'</strong></p>'+
+        '<div class="receipt-actions">'+receiptLink('print',result.id,'In phiếu thu')+
+        (result.has_proof?receiptLink('proof',result.id,'Ủy nhiệm chi'):'')+'</div>')
+      $('payment-fields').querySelector('a')?.focus()
+      if (application) {
+        try { await refresh(); render() } catch(refreshError) { notify(refreshError.message) }
+      }
+    } catch(failure) { error.textContent=failure.message }
+    finally { save.disabled=false; $('payment-close').disabled=false }
+  }
+}
+$('payment-close').onclick=()=>$('payment-dialog').close()
+$('payment-dialog').addEventListener('cancel',event=>{
+  if ($('payment-close').disabled) event.preventDefault()
+})
+
+$('close').onclick=()=>$('dialog').close()
+$('cancel').onclick=$('close').onclick
+const liveSite = 'https://chien-thang-quan-ly-dao-tao.thv3006.chatgpt.site'
+if (window.location.origin === liveSite) {
+  refresh().then(render).catch(e=>{
+    $('screen').innerHTML='<h1>Quản lý đào tạo</h1><p class="error" role="alert">'+esc(e.message)+'</p>'+
+      (e.status===401?'<a class="btn primary" target="_top" href="/signin-with-chatgpt?return_to=%2F">Đăng nhập bằng ChatGPT</a>':'')
+  })
+} else {
+  $('screen').innerHTML='<h1>Quản lý đào tạo</h1>'+
+    '<p class="muted">Đăng nhập vào hệ thống để xem khóa học, hồ sơ và lập phiếu thu.</p>'+
+    '<p><a class="btn primary" href="'+liveSite+'">Mở hệ thống Quản lý đào tạo</a></p>'
+}
+</script>
+</body>
+</html>
